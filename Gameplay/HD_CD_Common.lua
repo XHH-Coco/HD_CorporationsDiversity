@@ -96,6 +96,27 @@ GameEvents.HD_BuildBonusCorporation.Add(BuildBonusCorporation);
 -- ============================================================================================================================================================
 -- 加成战略产品项目
 -- ============================================================================================================================================================
+-- perf: GameInfo is static during a game. Build once (lazily) the ordered list of
+-- bonus/strategic resources that have a BUILDING_CREATE_PRODUCT_<ResourceType> building,
+-- in GameInfo.Resources() order, instead of scanning all Resources and doing a string
+-- concat + GameInfo.Buildings lookup per resource for every city every turn.
+-- Resources without such a building were a no-op in the original loop.
+local BonusStrategicProductList = nil;
+local function GetBonusStrategicProductList()
+  if BonusStrategicProductList == nil then
+    BonusStrategicProductList = {};
+    for row in GameInfo.Resources() do
+      if row.ResourceClassType == 'RESOURCECLASS_BONUS' or row.ResourceClassType == 'RESOURCECLASS_STRATEGIC' then
+        local buildingInfo = GameInfo.Buildings['BUILDING_CREATE_PRODUCT_' .. row.ResourceType];
+        if buildingInfo then
+          table.insert(BonusStrategicProductList, { ResourceType = row.ResourceType, BuildingIndex = buildingInfo.Index });
+        end
+      end
+    end
+  end
+  return BonusStrategicProductList;
+end
+
 function RefreshCityBonusStrategicProductProjects(playerId, cityId)
   local player = Players[playerId];
   if not player then return; end
@@ -107,8 +128,9 @@ function RefreshCityBonusStrategicProductProjects(playerId, cityId)
   local cityPlots = Utils.GetCityPlots(playerId, cityId);
   for _, plotId in pairs(cityPlots) do
     local plot = Map.GetPlotByIndex(plotId);
-    if plot and (plot:GetImprovementType() == CORPORATION_BONUS_INDEX
-      or plot:GetImprovementType() == CORPORATION_STRATEGIC_INDEX)
+    local improvementType = plot and plot:GetImprovementType();
+    if plot and (improvementType == CORPORATION_BONUS_INDEX
+      or improvementType == CORPORATION_STRATEGIC_INDEX)
       and not plot:IsImprovementPillaged()
     then
       local resourceId = plot:GetResourceType();
@@ -119,20 +141,16 @@ function RefreshCityBonusStrategicProductProjects(playerId, cityId)
     end
   end
 
-  for row in GameInfo.Resources() do
-    if row.ResourceClassType == 'RESOURCECLASS_BONUS' or row.ResourceClassType == 'RESOURCECLASS_STRATEGIC' then
-      if resourceMap[row.ResourceType] == true then
-        local buildingInfo = GameInfo.Buildings['BUILDING_CREATE_PRODUCT_' .. row.ResourceType];
-        if buildingInfo and not city:GetBuildings():HasBuilding(buildingInfo.Index) then
-          city:GetBuildQueue():CreateBuilding(buildingInfo.Index);
-          -- print("建造" .. buildingInfo.BuildingType);
-        end
-      else
-        local buildingInfo = GameInfo.Buildings['BUILDING_CREATE_PRODUCT_' .. row.ResourceType];
-        if buildingInfo and city:GetBuildings():HasBuilding(buildingInfo.Index) then
-          city:GetBuildings():RemoveBuilding(buildingInfo.Index);
-          -- print("摧毁" .. buildingInfo.BuildingType);
-        end
+  for _, entry in ipairs(GetBonusStrategicProductList()) do
+    if resourceMap[entry.ResourceType] == true then
+      if not city:GetBuildings():HasBuilding(entry.BuildingIndex) then
+        city:GetBuildQueue():CreateBuilding(entry.BuildingIndex);
+        -- print("建造" .. buildingInfo.BuildingType);
+      end
+    else
+      if city:GetBuildings():HasBuilding(entry.BuildingIndex) then
+        city:GetBuildings():RemoveBuilding(entry.BuildingIndex);
+        -- print("摧毁" .. buildingInfo.BuildingType);
       end
     end
   end
