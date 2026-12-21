@@ -727,11 +727,11 @@ insert or replace into EnglishText (Tag, Text) values
   ("LOC_HD_RESOURCE_OXEN_TRANSIT_CORPORATION_DESCRIPTION",                   "The oxcart is an important carrier of the long-standing farming culture of {1_CityName}."),
 
   ("LOC_HD_BUILD_RESOURCE_HAM_INDUSTRY_TEXT",                                "The mountain winds of {1_CityName} blow over pig legs hanging from eaves, slowly fermenting into ruby-like raw ham."),
-  ("LOC_HD_BUILD_RESOURCE_HAM_CORPORATION_TEXT",                             "A meat processing group has built a temperature- and humidity-controlled ham aging cellar in {1_CityName} to mass-produce this delicacy."),
+  ("LOC_HD_BUILD_RESOURCE_HAM_CORPORATION_TEXT",                             "A meat processing group has built a temperature- and humidity-controlled fresh pork aging cellar in {1_CityName} to mass-produce this delicacy."),
   ("LOC_HD_RESOURCE_HAM_CUISINE_INDUSTRY_DESCRIPTION",                       "Thin as paper slices of {1_CityName} ham melt in the mouth, carrying a lingering aftertaste of acorns and time."),
   ("LOC_HD_RESOURCE_HAM_CUISINE_CORPORATION_DESCRIPTION",                    "{1_CityName} Iberian-style ham is a perennial champion on our civilization`s list of high-end party foods and gifts."),
-  ("LOC_HD_RESOURCE_HAM_OIL_INDUSTRY_DESCRIPTION",                           "People in {1_CityName} are adept at rendering the leftover fat from ham into aromatic ham oil for sautéing vegetables."),
-  ("LOC_HD_RESOURCE_HAM_OIL_CORPORATION_DESCRIPTION",                        "{1_CityName} ham oil chili sauce, maximizing the richness of animal fat, is a magical noodle mixer in our civilization."),
+  ("LOC_HD_RESOURCE_HAM_OIL_INDUSTRY_DESCRIPTION",                           "People in {1_CityName} are adept at rendering the leftover fat from pork into aromatic lard for sautéing vegetables."),
+  ("LOC_HD_RESOURCE_HAM_OIL_CORPORATION_DESCRIPTION",                        "{1_CityName} lard chili sauce, maximizing the richness of animal fat, is a magical noodle mixer in our civilization."),
 
   ("LOC_HD_BUILD_RESOURCE_TRAVERTINE_INDUSTRY_TEXT",                         "Hot springs in {1_CityName} flow over cliffs, depositing porous yet tough travertine, like a staircase of time."),
   ("LOC_HD_BUILD_RESOURCE_TRAVERTINE_CORPORATION_TEXT",                      "A building materials company sustainably quarries travertine from {1_CityName}, turning it into a luxury material."),
@@ -1616,11 +1616,11 @@ insert or replace into LocalizedText (Language, Tag, Text) values
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_OXEN_TRANSIT_CORPORATION_DESCRIPTION",                   "牛车是{1_CityName}源远流长的农耕文化的重要载体。"),
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_HAM_INDUSTRY_TEXT",                                "{1_CityName}的山风吹拂着挂在屋檐下的猪腿，在时光中慢慢发酵成红宝石般的生火腿。"),
-  ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_HAM_CORPORATION_TEXT",                             "肉类食品集团在{1_CityName}建立起控温控湿的火腿窖藏库，规模化生产这一极品。"),
+  ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_HAM_CORPORATION_TEXT",                             "肉类食品集团在{1_CityName}建立起控温控湿的生鲜窖藏库，规模化生产这一极品。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_HAM_CUISINE_INDUSTRY_DESCRIPTION",                       "薄如蝉翼的{1_CityName}火腿切片入口即化，带着橡果和时间的绵长回味。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_HAM_CUISINE_CORPORATION_DESCRIPTION",                    "{1_CityName}伊比利亚式火腿，是我国高级酒会和礼品清单上的常胜将军。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_HAM_OIL_INDUSTRY_DESCRIPTION",                           "{1_CityName}人善于利用火腿修整下来的脂肪，炼出香气扑鼻的火腿油，用来煎炒蔬菜。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_HAM_OIL_CORPORATION_DESCRIPTION",                        "{1_CityName}火腿油辣酱，将动物油脂的醇厚发挥到极致，是我国拌面神器。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_HAM_OIL_INDUSTRY_DESCRIPTION",                           "{1_CityName}人善于利用肥猪肉，炼出香气扑鼻的猪油，用来煎炒蔬菜。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_HAM_OIL_CORPORATION_DESCRIPTION",                        "{1_CityName}猪油辣酱，将动物油脂的醇厚发挥到极致，是我国拌面神器。"),
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_TRAVERTINE_INDUSTRY_TEXT",                         "{1_CityName}的温泉沿着悬崖流淌，沉淀出多孔而坚韧的石灰华，如同时间的阶梯。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_TRAVERTINE_CORPORATION_TEXT",                      "建材公司可持续地采掘{1_CityName}的石灰华，将其变成奢侈的材料。"),
