@@ -13,6 +13,10 @@ insert or ignore into GameModePlayerInfoOverrides (GameModeType, Domain, Civiliz
   'GAMEMODE_MONOPOLIES', Domain, 'CIVILIZATION_BRAZIL', LeaderType, 'LOC_TRAIT_CIVILIZATION_AMAZON_DESCRIPTION_MONOPOLIES'
 from Players where CivilizationType = 'CIVILIZATION_BRAZIL';
 
+insert or ignore into GameModePlayerInfoOverrides (GameModeType, Domain, CivilizationType, LeaderType, CivilizationAbilityDescription) select
+  'GAMEMODE_MONOPOLIES', Domain, 'CIVILIZATION_NETHERLANDS', LeaderType, 'LOC_TRAIT_CIVILIZATION_GROTE_RIVIEREN_DESCRIPTION_MONOPOLIES'
+from Players where CivilizationType = 'CIVILIZATION_NETHERLANDS';
+
 insert or ignore into PlayerInfoOverrideQueries (QueryId) values
   ('HDMonopoliesModePlayerInfoOverrides');
 
