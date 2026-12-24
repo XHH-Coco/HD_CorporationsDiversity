@@ -13,12 +13,12 @@ insert or replace into GlobalParameters (Name, Value) values
 insert or ignore into Improvement_ValidResources (ImprovementType, ResourceType) select distinct
 	'IMPROVEMENT_INDUSTRY', ResourceType
 from HD_Monopoly_Resource_Categories where ResourceType in (select ResourceType from Resources where ResourceClassType = 'RESOURCECLASS_LUXURY')
-	and ResourceType not in (select ResourceType from HD_Resource_Classification where ResourceClassificationType in ('RESOURCE_CLASSIFICATION_CIVILIZATION', 'RESOURCE_CLASSIFICATION_CITYSTATE'));
+	and ResourceType not in (select ResourceType from HD_Resource_Classification where ResourceClassificationType in ('RESOURCE_CLASSIFICATION_CITYSTATE'));
 
 insert or ignore into Improvement_ValidResources (ImprovementType, ResourceType) select distinct
 	'IMPROVEMENT_CORPORATION', ResourceType
 from HD_Monopoly_Resource_Categories where ResourceType in (select ResourceType from Resources where ResourceClassType = 'RESOURCECLASS_LUXURY')
-	and ResourceType not in (select ResourceType from HD_Resource_Classification where ResourceClassificationType in ('RESOURCE_CLASSIFICATION_CIVILIZATION', 'RESOURCE_CLASSIFICATION_CITYSTATE'));
+	and ResourceType not in (select ResourceType from HD_Resource_Classification where ResourceClassificationType in ('RESOURCE_CLASSIFICATION_CITYSTATE'));
 
 update Improvement_ValidResources set MustRemoveFeature = 0 where ImprovementType = 'IMPROVEMENT_INDUSTRY';
 update Improvement_ValidResources set MustRemoveFeature = 0 where ImprovementType = 'IMPROVEMENT_CORPORATION';

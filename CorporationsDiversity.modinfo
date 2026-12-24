@@ -128,6 +128,7 @@
       <File>Assets/Monopoly/HD_Resources_Monopoly_2_64.dds</File>
       <File>Assets/Monopoly/HD_Resources_Monopoly_2_256.dds</File>
       <File>Assets/Monopoly/HD_Resources_Monopoly_2_FOW_256.dds</File>
+      <!-- 城邦资源 -->
       <File>Assets/Monopoly/HD_CityState_Resources_Monopoly_22.dds</File>
       <File>Assets/Monopoly/HD_CityState_Resources_Monopoly_32.dds</File>
       <File>Assets/Monopoly/HD_CityState_Resources_Monopoly_38.dds</File>
@@ -135,6 +136,16 @@
       <File>Assets/Monopoly/HD_CityState_Resources_Monopoly_64.dds</File>
       <File>Assets/Monopoly/HD_CityState_Resources_Monopoly_256.dds</File>
       <File>Assets/Monopoly/HD_CityState_Resources_Monopoly_FOW_256.dds</File>
+      <!-- 文明资源 -->
+      <!-- 荷兰 -->
+      <File>Assets/Monopoly/Netherlands/RESOURCES_CIVILIZATION_NETHERLANDS_MONOPOLY_22.dds</File>
+      <File>Assets/Monopoly/Netherlands/RESOURCES_CIVILIZATION_NETHERLANDS_MONOPOLY_32.dds</File>
+      <File>Assets/Monopoly/Netherlands/RESOURCES_CIVILIZATION_NETHERLANDS_MONOPOLY_38.dds</File>
+      <File>Assets/Monopoly/Netherlands/RESOURCES_CIVILIZATION_NETHERLANDS_MONOPOLY_50.dds</File>
+      <File>Assets/Monopoly/Netherlands/RESOURCES_CIVILIZATION_NETHERLANDS_MONOPOLY_64.dds</File>
+      <File>Assets/Monopoly/Netherlands/RESOURCES_CIVILIZATION_NETHERLANDS_MONOPOLY_256.dds</File>
+      <File>Assets/Monopoly/Netherlands/RESOURCES_CIVILIZATION_NETHERLANDS_MONOPOLY_FOW_256.dds</File>
+      <!-- 文明资源 End -->
       <File>Assets/Monopoly/HD_Batch_Products_Project_30.dds</File>
       <File>Assets/Monopoly/HD_Batch_Products_Project_32.dds</File>
       <File>Assets/Monopoly/HD_Batch_Products_Project_38.dds</File>
@@ -213,6 +224,7 @@
       <File>Icon/Icon_Buildings.xml</File>
       <File>Icon/Icon_Policies.xml</File>
       <File>Icon/Icon_Products.xml</File>
+      <File>Icon/Icon_Civilization_Products.sql</File>
       <File>Icon/Icon_Units.xml</File>
       <File>Icon/Icon_CustomEvents.xml</File>
     </UpdateIcons>
@@ -406,6 +418,7 @@
     <File>Icon/Icon_Buildings.xml</File>
     <File>Icon/Icon_Policies.xml</File>
     <File>Icon/Icon_Products.xml</File>
+    <File>Icon/Icon_Civilization_Products.sql</File>
     <File>Icon/Icon_Units.xml</File>
     <File>Icon/Icon_Resourceful2.xml</File>
     <File>Icon/Icon_CustomEvents.xml</File>
@@ -432,6 +445,7 @@
     <File>Assets/Monopoly/HD_Resources_Monopoly_2_64.dds</File>
     <File>Assets/Monopoly/HD_Resources_Monopoly_2_256.dds</File>
     <File>Assets/Monopoly/HD_Resources_Monopoly_2_FOW_256.dds</File>
+    <!-- 城邦资源 -->
     <File>Assets/Monopoly/HD_CityState_Resources_Monopoly_22.dds</File>
     <File>Assets/Monopoly/HD_CityState_Resources_Monopoly_32.dds</File>
     <File>Assets/Monopoly/HD_CityState_Resources_Monopoly_38.dds</File>
@@ -439,6 +453,16 @@
     <File>Assets/Monopoly/HD_CityState_Resources_Monopoly_64.dds</File>
     <File>Assets/Monopoly/HD_CityState_Resources_Monopoly_256.dds</File>
     <File>Assets/Monopoly/HD_CityState_Resources_Monopoly_FOW_256.dds</File>
+    <!-- 文明资源 -->
+    <!-- 荷兰 -->
+    <File>Assets/Monopoly/Netherlands/RESOURCES_CIVILIZATION_NETHERLANDS_MONOPOLY_22.dds</File>
+    <File>Assets/Monopoly/Netherlands/RESOURCES_CIVILIZATION_NETHERLANDS_MONOPOLY_32.dds</File>
+    <File>Assets/Monopoly/Netherlands/RESOURCES_CIVILIZATION_NETHERLANDS_MONOPOLY_38.dds</File>
+    <File>Assets/Monopoly/Netherlands/RESOURCES_CIVILIZATION_NETHERLANDS_MONOPOLY_50.dds</File>
+    <File>Assets/Monopoly/Netherlands/RESOURCES_CIVILIZATION_NETHERLANDS_MONOPOLY_64.dds</File>
+    <File>Assets/Monopoly/Netherlands/RESOURCES_CIVILIZATION_NETHERLANDS_MONOPOLY_256.dds</File>
+    <File>Assets/Monopoly/Netherlands/RESOURCES_CIVILIZATION_NETHERLANDS_MONOPOLY_FOW_256.dds</File>
+    <!-- 文明资源 End -->
     <File>Assets/Monopoly/HD_Batch_Products_Project_30.dds</File>
     <File>Assets/Monopoly/HD_Batch_Products_Project_32.dds</File>
     <File>Assets/Monopoly/HD_Batch_Products_Project_38.dds</File>

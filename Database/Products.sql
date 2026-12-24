@@ -95,7 +95,7 @@ delete from Projects_XP2 where ProjectType like 'PROJECT_CREATE_CORPORATION_PROD
 insert or ignore into Projects_MODE (ProjectType, ResourceType) select distinct
 	'PROJECT_CREATE_CORPORATION_PRODUCT_' || substr(ResourceType, 10), ResourceType
 from HD_Monopoly_Resource_Categories where ResourceType in (select ResourceType from Resources where ResourceClassType = 'RESOURCECLASS_LUXURY')
-  and ResourceType not in (select ResourceType from HD_Resource_Classification where ResourceClassificationType in ('RESOURCE_CLASSIFICATION_CIVILIZATION', 'RESOURCE_CLASSIFICATION_CITYSTATE'));
+  and ResourceType not in (select ResourceType from HD_Resource_Classification where ResourceClassificationType in ('RESOURCE_CLASSIFICATION_CITYSTATE'));
 
 insert or ignore into ProjectCompletionModifiers (ProjectType, ModifierId) select distinct
 	'PROJECT_CREATE_CORPORATION_PRODUCT_' || substr(ResourceType, 10), 'PROJECT_COMPLETION_CREATE_CORPORATION_PRODUCT_' || substr(ResourceType, 10)
@@ -110,32 +110,32 @@ insert or ignore into ModifierArguments (ModifierId, Name, Value) select distinc
 from HD_Monopoly_Resource_Categories;
 
 -- =====================================================================================================================================
--- 加成战略产品 文明城邦资源产品 虚拟建筑
+-- 加成战略产品 城邦资源产品 虚拟建筑
 -- =====================================================================================================================================
 insert or ignore into Types (Type, Kind) select
   'BUILDING_CREATE_PRODUCT_' || ResourceType, 'KIND_BUILDING'
 from HD_Monopoly_Resource_Categories where ResourceType in (select ResourceType from Resources where ResourceClassType in ('RESOURCECLASS_BONUS', 'RESOURCECLASS_STRATEGIC'))
-  or ResourceType in (select ResourceType from HD_Resource_Classification where ResourceClassificationType in ('RESOURCE_CLASSIFICATION_CIVILIZATION', 'RESOURCE_CLASSIFICATION_CITYSTATE'));
+  or ResourceType in (select ResourceType from HD_Resource_Classification where ResourceClassificationType in ('RESOURCE_CLASSIFICATION_CITYSTATE'));
 
 insert or ignore into Buildings (BuildingType, Name, Cost, Maintenance, AdvisorType, MustPurchase, InternalOnly) select
 	'BUILDING_CREATE_PRODUCT_' || ResourceType, 'LOC_PROJECT_CREATE_CORPORATION_PRODUCT_' || substr(ResourceType, 10) || '_NAME', 0, 0, 'ADVISOR_GENERIC', 1, 1
 from HD_Monopoly_Resource_Categories where ResourceType in (select ResourceType from Resources where ResourceClassType in ('RESOURCECLASS_BONUS', 'RESOURCECLASS_STRATEGIC'))
-  or ResourceType in (select ResourceType from HD_Resource_Classification where ResourceClassificationType in ('RESOURCE_CLASSIFICATION_CIVILIZATION', 'RESOURCE_CLASSIFICATION_CITYSTATE'));
+  or ResourceType in (select ResourceType from HD_Resource_Classification where ResourceClassificationType in ('RESOURCE_CLASSIFICATION_CITYSTATE'));
 
 insert or ignore into Buildings_XP2 (BuildingType, Pillage) select
   'BUILDING_CREATE_PRODUCT_' || ResourceType, 0
 from HD_Monopoly_Resource_Categories where ResourceType in (select ResourceType from Resources where ResourceClassType in ('RESOURCECLASS_BONUS', 'RESOURCECLASS_STRATEGIC'))
-  or ResourceType in (select ResourceType from HD_Resource_Classification where ResourceClassificationType in ('RESOURCE_CLASSIFICATION_CIVILIZATION', 'RESOURCE_CLASSIFICATION_CITYSTATE'));
+  or ResourceType in (select ResourceType from HD_Resource_Classification where ResourceClassificationType in ('RESOURCE_CLASSIFICATION_CITYSTATE'));
 
 insert or ignore into HD_DUMMY_BUILDINGS (BuildingType) select
   'BUILDING_CREATE_PRODUCT_' || ResourceType
 from HD_Monopoly_Resource_Categories where ResourceType in (select ResourceType from Resources where ResourceClassType in ('RESOURCECLASS_BONUS', 'RESOURCECLASS_STRATEGIC'))
-  or ResourceType in (select ResourceType from HD_Resource_Classification where ResourceClassificationType in ('RESOURCE_CLASSIFICATION_CIVILIZATION', 'RESOURCE_CLASSIFICATION_CITYSTATE'));
+  or ResourceType in (select ResourceType from HD_Resource_Classification where ResourceClassificationType in ('RESOURCE_CLASSIFICATION_CITYSTATE'));
 
 insert or ignore into Projects_XP2 (ProjectType, RequiredBuilding) select
 	'PROJECT_CREATE_CORPORATION_PRODUCT_' || substr(ResourceType, 10), 'BUILDING_CREATE_PRODUCT_' || ResourceType
 from HD_Monopoly_Resource_Categories where ResourceType in (select ResourceType from Resources where ResourceClassType in ('RESOURCECLASS_BONUS', 'RESOURCECLASS_STRATEGIC'))
-  or ResourceType in (select ResourceType from HD_Resource_Classification where ResourceClassificationType in ('RESOURCE_CLASSIFICATION_CIVILIZATION', 'RESOURCE_CLASSIFICATION_CITYSTATE'));
+  or ResourceType in (select ResourceType from HD_Resource_Classification where ResourceClassificationType in ('RESOURCE_CLASSIFICATION_CITYSTATE'));
 
 -- =====================================================================================================================================
 -- 产品产出

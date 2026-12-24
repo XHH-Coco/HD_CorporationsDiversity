@@ -1161,6 +1161,7 @@ CREATE TEMPORARY TABLE "HD_Civ_CS_Product_Text"(
   "ResourceType"  TEXT
 );
 insert or replace into HD_Civ_CS_Product_Text (ResourceType) values
+  -- 城邦资源
   ("RESOURCE_HD_CS_MANUSCRIPT"),
   ("RESOURCE_HD_CS_MEDICINAL_HERBS"),
   ("RESOURCE_HD_CS_DIDACTIC_MATERIALS"),
@@ -1196,7 +1197,14 @@ insert or replace into HD_Civ_CS_Product_Text (ResourceType) values
   ("RESOURCE_HD_CS_TIMEPIECE"),
   ("RESOURCE_HD_CS_SEWING_MACHINE"),
   ("RESOURCE_HD_CS_CANDLE"),
-  ("RESOURCE_HD_CS_WHITE_PAPER");
+  ("RESOURCE_HD_CS_WHITE_PAPER"),
+  -- 文明资源
+  -- 荷兰
+  ("RESOURCE_HD_NETHERLANDS_HYACINTH"),
+  ("RESOURCE_HD_NETHERLANDS_WITLOOF"),
+  ("RESOURCE_HD_NETHERLANDS_TULIP"),
+  ("RESOURCE_HD_NETHERLANDS_CARNATION"),
+  ("RESOURCE_HD_NETHERLANDS_FREESIA");
 
 --------------------------------------------------------------------------------
 -- Language: en_US
@@ -1477,7 +1485,43 @@ insert or replace into EnglishText (Tag, Text) values
   ("LOC_GREATWORK_PRODUCT_HD_CS_WHITE_PAPER_3_NAME",                         ""),
   ("LOC_GREATWORK_PRODUCT_HD_CS_WHITE_PAPER_4_NAME",                         ""),
   ("LOC_GREATWORK_PRODUCT_HD_CS_WHITE_PAPER_5_NAME",                         ""),
-  ("LOC_GREATWORK_PRODUCT_HD_CS_WHITE_PAPER_6_NAME",                         "");
+  ("LOC_GREATWORK_PRODUCT_HD_CS_WHITE_PAPER_6_NAME",                         ""),
+
+  -- 荷兰
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_HYACINTH_1_NAME",                         "Hyacinth Bulb in Glass Jar"),
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_HYACINTH_2_NAME",                         "Apollo's Hyacinth"),
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_HYACINTH_3_NAME",                         "Haarlem Hyacinth Perfume"),
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_HYACINTH_4_NAME",                         "Hyacinth Bulb Mail-Order Box"),
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_HYACINTH_5_NAME",                         "Amsterdam Canal Hyacinth Bouquet"),
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_HYACINTH_6_NAME",                         "Hyacinth from My Ex"),
+  
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_WITLOOF_1_NAME",                         "New Orleans Chicory Coffee"),
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_WITLOOF_2_NAME",                         "Chicons au Gratin"),
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_WITLOOF_3_NAME",                         "Chicory Root Inulin Powder"),
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_WITLOOF_4_NAME",                         "Blue Chicory Flower Tea"),
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_WITLOOF_5_NAME",                         "Bitter Witlof Salad"),
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_WITLOOF_6_NAME",                         "Witlof Grown in the Dark"),
+  
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_TULIP_1_NAME",                         "Semper Augustus"),
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_TULIP_2_NAME",                         "Keukenhof Tulip Bouquet"),
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_TULIP_3_NAME",                         "Queen of Night Black Tulip"),
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_TULIP_4_NAME",                         "Delft Blue Tulip Vase"),
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_TULIP_5_NAME",                         "Aalsmeer Tulip Auction Lot"),
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_TULIP_6_NAME",                         "1637 Tulip Bulb Futures Contract"),
+  
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_CARNATION_1_NAME",                         "Mother's Day Carnation Bouquet"),
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_CARNATION_2_NAME",                         "Carnation Boutonniere"),
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_CARNATION_3_NAME",                         "Candied Carnation Petals"),
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_CARNATION_4_NAME",                         "Clove Pink Carnation Soap"),
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_CARNATION_5_NAME",                         "Carnation Revolution Badge"),
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_CARNATION_6_NAME",                         "Carnation Evaporated Milk"),
+  
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_FREESIA_1_NAME",                         "English Pear & Freesia Cologne"),
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_FREESIA_2_NAME",                         "Freesia Scented Candle"),
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_FREESIA_3_NAME",                         "Freesia Bridal Bouquet"),
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_FREESIA_4_NAME",                         "Freesia Absolute Oil"),
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_FREESIA_5_NAME",                         "Greenhouse Freesia Potted Plant"),
+  ("LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_FREESIA_6_NAME",                         "Freesia Cologne Dupe");
 
 insert or replace into LocalizedText (Language, Tag, Text) values
   ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_CS_MANUSCRIPT_1_NAME",                         ""),
@@ -1730,4 +1774,40 @@ insert or replace into LocalizedText (Language, Tag, Text) values
   ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_CS_WHITE_PAPER_3_NAME",                         ""),
   ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_CS_WHITE_PAPER_4_NAME",                         ""),
   ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_CS_WHITE_PAPER_5_NAME",                         ""),
-  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_CS_WHITE_PAPER_6_NAME",                         "");
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_CS_WHITE_PAPER_6_NAME",                         ""),
+
+  -- 荷兰
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_HYACINTH_1_NAME",                         "水培风信子球茎"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_HYACINTH_2_NAME",                         "阿波罗的风信子"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_HYACINTH_3_NAME",                         "哈勒姆风信子香水"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_HYACINTH_4_NAME",                         "风信子球茎邮购礼盒"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_HYACINTH_5_NAME",                         "阿姆斯特丹风信子花束"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_HYACINTH_6_NAME",                         "前任送的风信子"),
+  
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_WITLOOF_1_NAME",                         "新奥尔良菊苣咖啡"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_WITLOOF_2_NAME",                         "火腿奶酪焗菊苣"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_WITLOOF_3_NAME",                         "菊苣根益生元粉"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_WITLOOF_4_NAME",                         "菊苣蓝花茶"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_WITLOOF_5_NAME",                         "菊苣苦叶沙拉"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_WITLOOF_6_NAME",                         "见不得光的菊苣"),
+  
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_TULIP_1_NAME",                         "永远的奥古斯都"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_TULIP_2_NAME",                         "库肯霍夫郁金香花束"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_TULIP_3_NAME",                         "夜皇后黑郁金香"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_TULIP_4_NAME",                         "代尔夫特蓝陶郁金香花瓶"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_TULIP_5_NAME",                         "阿尔斯梅尔郁金香拍品"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_TULIP_6_NAME",                         "1637年郁金香球茎期货合约"),
+  
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_CARNATION_1_NAME",                         "母亲节康乃馨花束"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_CARNATION_2_NAME",                         "康乃馨胸花"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_CARNATION_3_NAME",                         "糖渍康乃馨花瓣"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_CARNATION_4_NAME",                         "丁香康乃馨手工皂"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_CARNATION_5_NAME",                         "康乃馨革命纪念徽章"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_CARNATION_6_NAME",                         "三花淡奶"),
+  
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_FREESIA_1_NAME",                         "英国梨与小苍兰香水"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_FREESIA_2_NAME",                         "小苍兰香薰蜡烛"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_FREESIA_3_NAME",                         "新娘小苍兰手捧花"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_FREESIA_4_NAME",                         "小苍兰单方精油"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_FREESIA_5_NAME",                         "温室小苍兰盆栽"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_HD_NETHERLANDS_FREESIA_6_NAME",                         "小苍兰平替香水");
