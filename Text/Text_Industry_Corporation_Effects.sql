@@ -15,7 +15,7 @@ insert or replace into EnglishText (Tag, Text) values
   ("LOC_INDUSTRY_HD_VEGETABLE_BONUS_DESCRIPTION",                  "+5 [ICON_GOLD] Gold from each [ICON_CITIZEN] Citizen in this city."),
   ("LOC_CORPORATION_HD_VEGETABLE_BONUS_DESCRIPTION",               "+5% [ICON_FOOD] Food and [ICON_GOLD] Gold to cities with Tier 3 Neighborhood buildings."),
   -- 酿造
-  ("LOC_INDUSTRY_HD_BREWING_BONUS_DESCRIPTION",                    "Districts and improvements in this city adjacent to Hydraulic District receive +1 [ICON_Culture] Culture and +3 [ICON_GOLD] Gold."),
+  ("LOC_INDUSTRY_HD_BREWING_BONUS_DESCRIPTION",                    "Plots in this city adjacent to fresh water or Hydraulic facilities receive +1 [ICON_Culture] Culture and +3 [ICON_GOLD] Gold."),
   ("LOC_CORPORATION_HD_BREWING_BONUS_DESCRIPTION",                 "City with a [ICON_GOVERNOR] Governor +5% Growth rate and [ICON_GOLD] Gold."),
   -- 饮料
   ("LOC_INDUSTRY_HD_BEVERAGE_BONUS_DESCRIPTION",                   "+0.8 [ICON_SCIENCE] Science and [ICON_CULTURE] Culture from each [ICON_CITIZEN] Citizen in this city."),
@@ -111,7 +111,7 @@ insert or replace into LocalizedText (Language, Tag, Text) values
   ("zh_Hans_CN",  "LOC_INDUSTRY_HD_VEGETABLE_BONUS_DESCRIPTION",                  "本城的每位 [ICON_CITIZEN] 公民+5 [ICON_GOLD] 金币。"),
   ("zh_Hans_CN",  "LOC_CORPORATION_HD_VEGETABLE_BONUS_DESCRIPTION",               "有社区三级建筑的城市+5% [ICON_FOOD] 食物和 [ICON_GOLD] 金币。"),
   -- 酿造
-  ("zh_Hans_CN",  "LOC_INDUSTRY_HD_BREWING_BONUS_DESCRIPTION",                    "本城相邻水利工程区域的区域和改良+1 [ICON_Culture] 文化值和+3 [ICON_GOLD] 金币。"),
+  ("zh_Hans_CN",  "LOC_INDUSTRY_HD_BREWING_BONUS_DESCRIPTION",                    "本城相邻淡水或水利工程的单元格+1 [ICON_Culture] 文化值和+3 [ICON_GOLD] 金币。"),
   ("zh_Hans_CN",  "LOC_CORPORATION_HD_BREWING_BONUS_DESCRIPTION",                 "有 [ICON_GOVERNOR] 总督就职的城市+5%余粮和 [ICON_GOLD] 金币。"),
   -- 饮料
   ("zh_Hans_CN",  "LOC_INDUSTRY_HD_BEVERAGE_BONUS_DESCRIPTION",                   "本城的每位 [ICON_CITIZEN] 公民+0.8 [ICON_SCIENCE] 科技值和 [ICON_CULTURE] 文化值。"),
