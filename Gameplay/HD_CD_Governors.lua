@@ -92,7 +92,7 @@ GameEvents.HD_BuildBonusIndustry.Add(BuildBonusIndustry);
 -- ============================================================================================================================================================
 -- 瑞娜
 -- ============================================================================================================================================================
--- 股份投资 建造海外投资人
+-- 股份投资 建造特产商
 function ReynaRefreshOverseasInvestorBuilding(playerId, cityId)
   local player = Players[playerId];
   if not player then return; end
@@ -111,9 +111,9 @@ function ReynaRefreshOverseasInvestorBuilding(playerId, cityId)
   end
 end
 
--- 海外投资人 选择城邦
+-- 特产商 选择城邦
 function OverseasInvestorChooseCityState(playerId, unitId)
-  print('海外投资人 选择城邦');
+  print('特产商 选择城邦');
 
   local player = Players[playerId];
   if not player then return; end
@@ -125,9 +125,9 @@ function OverseasInvestorChooseCityState(playerId, unitId)
 end
 GameEvents.HD_OverseasInvestorChooseCityState.Add(OverseasInvestorChooseCityState);
 
--- 海外投资人 建造特产商行
+-- 特产商 建造特产商行
 function OverseasInvestorBuildTransnational(playerId, param)
-  print('海外投资人 建造特产商行');
+  print('特产商 建造特产商行');
   local scriptParam = param.ScriptParam or {};
 
   local player = Players[playerId];

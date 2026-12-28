@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <GameData>
   <IconDefinitions>
-    <Row Name="ICON_UNIT_HD_OVERSEAS_INVESTOR"						                  Atlas="ICON_ATLAS_LEU_MONPOLYPLUS_UNIT_FLAGS"     Index="0"/>
-    <Row Name="ICON_UNIT_HD_OVERSEAS_INVESTOR_WHITE"						            Atlas="ICON_ATLAS_LEU_MONPOLYPLUS_UNIT_FLAGS"     Index="0"/>
+    <Row Name="ICON_UNIT_HD_OVERSEAS_INVESTOR"						                  Atlas="ATLAS_HD_NEW_UNITS"     Index="11"/>
+    <Row Name="ICON_UNIT_HD_OVERSEAS_INVESTOR_WHITE"						            Atlas="ATLAS_HD_NEW_UNITS"     Index="11"/>
     <Row Name="ICON_UNIT_HD_OVERSEAS_INVESTOR_PORTRAIT"						          Atlas="ICON_ATLAS_LEU_MONPOLYPLUS_UNIT_PORTRAITS" Index="0"/>
     <Row Name="ICON_ETHNICITY_AFRICAN_UNIT_HD_OVERSEAS_INVESTOR_PORTRAIT"   Atlas="ICON_ATLAS_LEU_MONPOLYPLUS_UNIT_PORTRAITS" Index="1"/>
     <Row Name="ICON_ETHNICITY_MEDIT_UNIT_HD_OVERSEAS_INVESTOR_PORTRAIT"     Atlas="ICON_ATLAS_LEU_MONPOLYPLUS_UNIT_PORTRAITS" Index="2"/>
