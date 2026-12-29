@@ -78,7 +78,7 @@ insert or replace into LocalizedText (Language, Tag, Text) values
   ("zh_Hans_CN",  "LOC_UNIT_LEU_TYCOON_NAME",                             "大亨"),
   ("zh_Hans_CN",  "LOC_UNIT_LEU_TYCOON_DESCRIPTION",                      "需要商业中心二级建筑或港口一级建筑方可建造或购买的高价平民单位。[NEWLINE][NEWLINE]可以在奢侈资源上创立行业，在研究“蒸汽动力”后，他们也可建造铁路和火车站来改善你的领土上的区域产出、贸易和 [ICON_PRODUCTION] 生产力。"),
   ("zh_Hans_CN",  "LOC_UNIT_LEU_INVESTOR_NAME",                           "投资人"),
-  ("zh_Hans_CN",  "LOC_UNIT_LEU_INVESTOR_DESCRIPTION",                    "需要商业中心三级建筑或港口二级建筑方可建造或购买的高价平民单位。[NEWLINE][NEWLINE]投资人可以创立公司，让你的文明创造 [ICON_GREATWORK_PRODUCT] 产品以获得额外的产出和 [ICON_TOURISM] 旅游业绩。此外，他们可以用来在其他文明中建造仓库和集装箱港口，进一步强化贸易和你的公司。"),
+  ("zh_Hans_CN",  "LOC_UNIT_LEU_INVESTOR_DESCRIPTION",                    "需要商业中心三级建筑或港口二级建筑方可建造或购买的高价平民单位。[NEWLINE][NEWLINE]投资人可以创立公司，让你的文明创造 [ICON_GREATWORK_PRODUCT] 产品以获得额外的产出和 [ICON_TOURISM] 旅游业绩。"),
   ("zh_Hans_CN",  "LOC_ABILITY_HD_GOVERNOR_DEFENDER_RIGHT_2_MILITARY_ENGINEERING_ABILITY_2_DESCRIPTION",  "{LOC_GOVERNOR_PROMOTION_HD_DEFENDER_RIGHT_2_NAME}：允许单位在战略资源上创立行业。需要消耗30点对应战略资源和3次 [ICON_CHARGES] 建造次数。"),
   ("zh_Hans_CN",  "LOC_ABILITY_HD_GOVERNOR_MANAGER_LEFT_2_BUILDER_ABILITY_DESCRIPTION",                   "{LOC_GOVERNOR_PROMOTION_HD_MANAGER_LEFT_2_NAME}：允许单位在加成资源上创立行业。需要消耗4次 [ICON_CHARGES] 建造次数。"),
   ("zh_Hans_CN",  "LOC_ABILITY_HD_RUHR_VALLEY_TYCOON_ABILITY_DESCRIPTION",      "{LOC_BUILDING_RUHR_VALLEY_NAME}：允许单位在加成资源或战略资源上创立行业。创立战略资源行业需要消耗15点对应战略资源。"),
