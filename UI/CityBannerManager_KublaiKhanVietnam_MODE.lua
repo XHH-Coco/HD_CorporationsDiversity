@@ -754,7 +754,7 @@ function OnClickChateauInstanceIcon(x, y)
 		local productionResourceIndex = plot:GetProperty(CHATEAU_PRODUCTION_RESOURCE_TAG) or -1;
 		if productionResourceIndex == -1 then
 			local resourceMap = Utils.GetCityPlotsResources(playerId, city:GetID(), {
-				ClassificationList = {'RESOURCE_CLASSIFICATION_HD_CROPS', 'RESOURCE_CLASSIFICATION_HD_FRUIT', 'RESOURCE_CLASSIFICATION_HD_BREWING', 'RESOURCE_CLASSIFICATION_HD_BEVERAGE'},
+				ClassificationList = {'RESOURCE_CLASSIFICATION_HD_STAPLE', 'RESOURCE_CLASSIFICATION_HD_FRUIT', 'RESOURCE_CLASSIFICATION_HD_BREWING', 'RESOURCE_CLASSIFICATION_HD_BEVERAGE'},
 				NeedImproved = true
 			});
 			local resourceList = {};

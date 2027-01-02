@@ -444,7 +444,7 @@ function BuildChateau(x, y, improvementId, playerId, resourceId, isPillaged, isW
 
     -- 查询本城的合法资源 作为生产资源待选列表
     local resourceMap = Utils.GetCityPlotsResources(playerId, city:GetID(), {
-      ClassificationList = {'RESOURCE_CLASSIFICATION_HD_CROPS', 'RESOURCE_CLASSIFICATION_HD_FRUIT', 'RESOURCE_CLASSIFICATION_HD_BREWING', 'RESOURCE_CLASSIFICATION_HD_BEVERAGE'},
+      ClassificationList = {'RESOURCE_CLASSIFICATION_HD_STAPLE', 'RESOURCE_CLASSIFICATION_HD_FRUIT', 'RESOURCE_CLASSIFICATION_HD_BREWING', 'RESOURCE_CLASSIFICATION_HD_BEVERAGE'},
       NeedImproved = true
     });
     local resourceList = {};

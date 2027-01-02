@@ -137,7 +137,7 @@ insert or ignore into HD_Chateau_Resources (ResourceType, ResourceClassType) sel
   ResourceType, ResourceClassType
 from Resources where ResourceType in
   (select ResourceType from HD_Resource_Classification where ResourceClassificationType in (
-    'RESOURCE_CLASSIFICATION_HD_CROPS',
+    'RESOURCE_CLASSIFICATION_HD_STAPLE',
     'RESOURCE_CLASSIFICATION_HD_FRUIT',
     'RESOURCE_CLASSIFICATION_HD_BREWING',
     'RESOURCE_CLASSIFICATION_HD_BEVERAGE',
@@ -155,11 +155,11 @@ create table HD_Chateau_Categories(
 insert or ignore into HD_Chateau_Categories (Category) select Category
   from HD_Monopoly_Resource_Categories where ResourceType in (select ResourceType from HD_Chateau_Resources);
 
--- 行业特效modifier只需要写所有庄稼、水果、饮料、酿造、服装、艺术、饰品或花木类资源所对应的行业特效
+-- 行业特效modifier只需要写所有主食、水果、饮料、酿造、服装、艺术、饰品或花木类资源所对应的行业特效
 insert or ignore into ImprovementModifiers (ImprovementType, ModifierId) select 'IMPROVEMENT_CHATEAU', ModifierId
   from HD_IndustryModifiers where Category in (select Category from HD_Chateau_Categories);
 
--- 送奢侈modifier只需要写所有庄稼、水果、饮料、酿造、服装、艺术、饰品或花木类奢侈资源
+-- 送奢侈modifier只需要写所有主食、水果、饮料、酿造、服装、艺术、饰品或花木类奢侈资源
 insert or ignore into ImprovementModifiers (ImprovementType, ModifierId) select
   'IMPROVEMENT_CHATEAU', 'HD_MONOPOLY_CHATEAU_GRANT_' || ResourceType
 from HD_Chateau_Resources where ResourceClassType = 'RESOURCECLASS_LUXURY';

@@ -240,9 +240,9 @@ insert or replace into EnglishText (Tag, Text) values
   ("LOC_GREATWORK_PRODUCT_LEAD_1_NAME",                           "No.10 Lead Shot"),
   ("LOC_GREATWORK_PRODUCT_LEAD_2_NAME",                           "Lead Type"),
   ("LOC_GREATWORK_PRODUCT_LEAD_3_NAME",                           "Roman Lead Pipe"),
-  ("LOC_GREATWORK_PRODUCT_LEAD_4_NAME",                           "Zinc Gluconate Oral Solution"),
-  ("LOC_GREATWORK_PRODUCT_LEAD_5_NAME",                           "Lithopone"),
-  ("LOC_GREATWORK_PRODUCT_LEAD_6_NAME",                           "Zinc-Ion Battery"),
+  ("LOC_GREATWORK_PRODUCT_LEAD_4_NAME",                           "Lead Face-painting"),
+  ("LOC_GREATWORK_PRODUCT_LEAD_5_NAME",                           "Red Lead"),
+  ("LOC_GREATWORK_PRODUCT_LEAD_6_NAME",                           "Lead Glaze"),
 
   ("LOC_GREATWORK_PRODUCT_OAK_1_NAME",                            "Druid's Scared Oak"),
   ("LOC_GREATWORK_PRODUCT_OAK_2_NAME",                            "Tannin Extract"),
@@ -370,6 +370,19 @@ insert or replace into EnglishText (Tag, Text) values
   ("LOC_GREATWORK_PRODUCT_URANIUM_4_NAME",                        "Gilbert Atomic Energy Lab Toy"),
   ("LOC_GREATWORK_PRODUCT_URANIUM_5_NAME",                        "Washington-class Submarine Model"),
   ("LOC_GREATWORK_PRODUCT_URANIUM_6_NAME",                        "Nuclear Physics Textbook"),
+
+  -- 产品改名
+  ("LOC_GREATWORK_PRODUCT_DYES_1_NAME",                           "Compound Gromwell Oil"),
+  ("LOC_GREATWORK_PRODUCT_DYES_2_NAME",                           "Gromwell Gel"),
+  ("LOC_GREATWORK_PRODUCT_DYES_3_NAME",                           "Gromwell Skincare Cream"),
+  ("LOC_GREATWORK_PRODUCT_DYES_4_NAME",                           "Handmade Gromwell Soap"),
+  ("LOC_GREATWORK_PRODUCT_DYES_5_NAME",                           "Gromwell Red Dye"),
+
+  ("LOC_GREATWORK_PRODUCT_INCENSE_1_NAME",                        "Plum Blossom Incense"),
+  ("LOC_GREATWORK_PRODUCT_INCENSE_2_NAME",                        "Rose Garment Incense"),
+  ("LOC_GREATWORK_PRODUCT_INCENSE_3_NAME",                        "Xiji Fragrance Pill"),
+  ("LOC_GREATWORK_PRODUCT_INCENSE_4_NAME",                        "Princess Nanyang's Garment Incense"),
+  ("LOC_GREATWORK_PRODUCT_INCENSE_5_NAME",                        "Spring Tidings in the Snow"),
 
   -- 产品项目
   ("LOC_PROJECT_CREATE_CORPORATION_PRODUCT_BANANAS_NAME",             "[ICON_RESOURCE_BANANAS] Bananas Corporation: Create New Product"),
@@ -812,9 +825,9 @@ insert or replace into LocalizedText (Language, Tag, Text) values
   ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_LEAD_1_NAME",                            "10号铅弹"),
   ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_LEAD_2_NAME",                            "铅字"),
   ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_LEAD_3_NAME",                            "罗马铅管"),
-  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_LEAD_4_NAME",                            "葡萄糖酸锌口服液"),
-  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_LEAD_5_NAME",                            "锌钡白"),
-  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_LEAD_6_NAME",                            "锌离子电池"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_LEAD_4_NAME",                            "铅华"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_LEAD_5_NAME",                            "铅丹"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_LEAD_6_NAME",                            "铅釉"),
 
   ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_OAK_1_NAME",                             "德鲁伊的神圣橡树"),
   ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_OAK_2_NAME",                             "栲胶鞣剂"),
@@ -943,6 +956,19 @@ insert or replace into LocalizedText (Language, Tag, Text) values
   ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_URANIUM_5_NAME",                         "华盛顿级核潜艇模型"),
   ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_URANIUM_6_NAME",                         "核物理教科书"),
   
+  -- 产品改名
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_DYES_1_NAME",                            "复方紫草油"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_DYES_2_NAME",                            "紫草凝胶"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_DYES_3_NAME",                            "紫草护肤霜"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_DYES_4_NAME",                            "紫草手工皂"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_DYES_5_NAME",                            "紫草红染剂"),
+
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_INCENSE_1_NAME",                         "梅蕊香"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_INCENSE_2_NAME",                         "蔷薇衣香"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_INCENSE_3_NAME",                         "息肌丸"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_INCENSE_4_NAME",                         "南阳公主熏衣香"),
+  ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_INCENSE_5_NAME",                         "雪中春信"),
+
   -- 产品项目
   ("zh_Hans_CN",  "LOC_PROJECT_CREATE_CORPORATION_PRODUCT_BANANAS_NAME",             "[ICON_RESOURCE_BANANAS] 香蕉公司：开发新产品"),
   ("zh_Hans_CN",  "LOC_PROJECT_CREATE_CORPORATION_PRODUCT_BANANAS_SHORT_NAME",       "[ICON_RESOURCE_BANANAS] 开发新的香蕉产品"),
@@ -1016,9 +1042,9 @@ insert or replace into LocalizedText (Language, Tag, Text) values
   ("zh_Hans_CN",  "LOC_PROJECT_CREATE_CORPORATION_PRODUCT_GRANITE_SHORT_NAME",       "[ICON_RESOURCE_GRANITE] 开发新的花岗岩产品"),
   ("zh_Hans_CN",  "LOC_PROJECT_CREATE_CORPORATION_PRODUCT_GRANITE_DESCRIPTION",      "利用 [ICON_RESOURCE_GRANITE] 花岗岩资源为世界开发新产品。"),
   
-  ("zh_Hans_CN",  "LOC_PROJECT_CREATE_CORPORATION_PRODUCT_LEAD_NAME",             "[ICON_RESOURCE_LEAD] 铅锌矿公司：开发新产品"),
-  ("zh_Hans_CN",  "LOC_PROJECT_CREATE_CORPORATION_PRODUCT_LEAD_SHORT_NAME",       "[ICON_RESOURCE_LEAD] 开发新的铅锌矿产品"),
-  ("zh_Hans_CN",  "LOC_PROJECT_CREATE_CORPORATION_PRODUCT_LEAD_DESCRIPTION",      "利用 [ICON_RESOURCE_LEAD] 铅锌矿资源为世界开发新产品。"),
+  ("zh_Hans_CN",  "LOC_PROJECT_CREATE_CORPORATION_PRODUCT_LEAD_NAME",             "[ICON_RESOURCE_LEAD] 方铅矿公司：开发新产品"),
+  ("zh_Hans_CN",  "LOC_PROJECT_CREATE_CORPORATION_PRODUCT_LEAD_SHORT_NAME",       "[ICON_RESOURCE_LEAD] 开发新的方铅矿产品"),
+  ("zh_Hans_CN",  "LOC_PROJECT_CREATE_CORPORATION_PRODUCT_LEAD_DESCRIPTION",      "利用 [ICON_RESOURCE_LEAD] 方铅矿资源为世界开发新产品。"),
   
   ("zh_Hans_CN",  "LOC_PROJECT_CREATE_CORPORATION_PRODUCT_OAK_NAME",             "[ICON_RESOURCE_OAK] 橡木公司：开发新产品"),
   ("zh_Hans_CN",  "LOC_PROJECT_CREATE_CORPORATION_PRODUCT_OAK_SHORT_NAME",       "[ICON_RESOURCE_OAK] 开发新的橡木产品"),

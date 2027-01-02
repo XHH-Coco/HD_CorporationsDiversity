@@ -28,8 +28,8 @@ insert or replace into EnglishText (Tag, Text) values
 
   ("LOC_HD_BUILD_RESOURCE_BANANAS_INDUSTRY_TEXT",                            "The resourceful working people of {1_CityName} have selectively bred various bananas from wild grasses. Now it is time to select the best strains and sow them."),
   ("LOC_HD_BUILD_RESOURCE_BANANAS_CORPORATION_TEXT",                         "The bananas produced in {1_CityName} are sweet but difficult to preserve. Food processing plants plan to use these materials to make beverages and foods that are easy to transport and sell."),
-  ("LOC_HD_RESOURCE_BANANAS_CROPS_INDUSTRY_DESCRIPTION",                     "The inhabitants of the forests in {1_CityName} have long been accustomed to using plantains as their staple food. Large-scale cultivation of plantains in the local forests makes good use of the land."),
-  ("LOC_HD_RESOURCE_BANANAS_CROPS_CORPORATION_DESCRIPTION",                  "Commercial plantain plantations have brought deep development to the forestlands of {1_CityName}."),
+  ("LOC_HD_RESOURCE_BANANAS_STAPLE_INDUSTRY_DESCRIPTION",                    "The inhabitants of the forests in {1_CityName} have long been accustomed to using plantains as their staple food. Large-scale cultivation of plantains in the local forests makes good use of the land."),
+  ("LOC_HD_RESOURCE_BANANAS_STAPLE_CORPORATION_DESCRIPTION",                 "Commercial plantain plantations have brought deep development to the forestlands of {1_CityName}."),
   ("LOC_HD_RESOURCE_BANANAS_FRUIT_INDUSTRY_DESCRIPTION",                     "The local officials of {1_CityName} have offered bananas to your court for making summer fruit platters."),
   ("LOC_HD_RESOURCE_BANANAS_FRUIT_CORPORATION_DESCRIPTION",                  "With the establishment of a mature transportation system, the sweet bananas produced in {1_CityName} will reach thousands of households across our civilization."),
 
@@ -49,10 +49,10 @@ insert or replace into EnglishText (Tag, Text) values
 
   ("LOC_HD_BUILD_RESOURCE_CRABS_INDUSTRY_TEXT",                              "Every low tide, crabs can be seen foraging everywhere on the mudflats outside {1_CityName}, and villagers pick them up with buckets."),
   ("LOC_HD_BUILD_RESOURCE_CRABS_CORPORATION_TEXT",                           "The crab fishing fleet of {1_CityName} is equipped with the latest refrigeration technology, sending the fresh seafood to distant places."),
-  ("LOC_HD_RESOURCE_CRABS_CUISINE_INDUSTRY_DESCRIPTION",                     "Chefs in {1_CityName} have meticulously developed various methods of cooking crab, attracting food lovers from all directions."),
-  ("LOC_HD_RESOURCE_CRABS_CUISINE_CORPORATION_DESCRIPTION",                  "The crab-themed restaurant chain named after {1_CityName} blossoms everywhere across our civilization, with tantalizing aromas wafting through the streets."),
-  ("LOC_HD_RESOURCE_CRABS_SEAFOOD_INDUSTRY_DESCRIPTION",                     "When the fishing boats of {1_CityName} return, their holds are full of plump crabs, bringing vitality to the port."),
-  ("LOC_HD_RESOURCE_CRABS_SEAFOOD_CORPORATION_DESCRIPTION",                  "Canned crab meat and frozen crab legs set off from {1_CityName}, becoming delicious seafood dishes on our tables."),
+  ("LOC_HD_RESOURCE_CRABS_DELICACY_INDUSTRY_DESCRIPTION",                    "Chefs in {1_CityName} have meticulously developed various methods of cooking crab, attracting food lovers from all directions."),
+  ("LOC_HD_RESOURCE_CRABS_DELICACY_CORPORATION_DESCRIPTION",                 "The crab-themed restaurant chain named after {1_CityName} blossoms everywhere across our civilization, with tantalizing aromas wafting through the streets."),
+  ("LOC_HD_RESOURCE_CRABS_AQUACULTURE_INDUSTRY_DESCRIPTION",                 "When the fishing boats of {1_CityName} return, their holds are full of plump crabs, bringing vitality to the port."),
+  ("LOC_HD_RESOURCE_CRABS_AQUACULTURE_CORPORATION_DESCRIPTION",              "Canned crab meat and frozen crab legs set off from {1_CityName}, becoming delicious seafood dishes on our tables."),
 
   ("LOC_HD_BUILD_RESOURCE_DEER_INDUSTRY_TEXT",                               "In the lush green forests surrounding {1_CityName}, graceful deer, like forest spirits, have always been revered by hunters."),
   ("LOC_HD_BUILD_RESOURCE_DEER_CORPORATION_TEXT",                            "To protect wild deer populations while meeting market demand, a dedicated deer ranch has been established in {1_CityName}."),
@@ -63,17 +63,17 @@ insert or replace into EnglishText (Tag, Text) values
 
   ("LOC_HD_BUILD_RESOURCE_FISH_INDUSTRY_TEXT",                               "Every spring, schools of silvery Spanish mackerel migrate back to the coastal waters of {1_CityName}, and fishermen have long prepared their nets for this annual harvest."),
   ("LOC_HD_BUILD_RESOURCE_FISH_CORPORATION_TEXT",                            "Deep-sea fishing companies and cold-chain processing plants have settled in {1_CityName}, quick-freezing and slicing the mackerel, sending them continuously to inland markets."),
-  ("LOC_HD_RESOURCE_FISH_CUISINE_INDUSTRY_DESCRIPTION",                      "Chefs in {1_CityName} mince the mackerel into a paste, then squeeze it into white, translucent fish noodles—so fresh it`s beyond belief."),
-  ("LOC_HD_RESOURCE_FISH_CUISINE_CORPORATION_DESCRIPTION",                   "{1_CityName} Spanish mackerel wontons and fish dumplings, with their uniquely springy texture, stand out in our civilization`s frozen food sector."),
-  ("LOC_HD_RESOURCE_FISH_SEAFOOD_INDUSTRY_DESCRIPTION",                      "At the morning market of {1_CityName}`s port, fresh Spanish mackerel glisten on crushed ice, and discerning customers come early to buy."),
-  ("LOC_HD_RESOURCE_FISH_SEAFOOD_CORPORATION_DESCRIPTION",                   "{1_CityName}-produced mackerel fillets and fish balls are springy and delicious, becoming popular ingredients for hot pot and home cooking in our civilization."),
+  ("LOC_HD_RESOURCE_FISH_DELICACY_INDUSTRY_DESCRIPTION",                     "Chefs in {1_CityName} mince the mackerel into a paste, then squeeze it into white, translucent fish noodles—so fresh it`s beyond belief."),
+  ("LOC_HD_RESOURCE_FISH_DELICACY_CORPORATION_DESCRIPTION",                  "{1_CityName} Spanish mackerel wontons and fish dumplings, with their uniquely springy texture, stand out in our civilization`s frozen food sector."),
+  ("LOC_HD_RESOURCE_FISH_AQUACULTURE_INDUSTRY_DESCRIPTION",                  "At the morning market of {1_CityName}`s port, fresh Spanish mackerel glisten on crushed ice, and discerning customers come early to buy."),
+  ("LOC_HD_RESOURCE_FISH_AQUACULTURE_CORPORATION_DESCRIPTION",               "{1_CityName}-produced mackerel fillets and fish balls are springy and delicious, becoming popular ingredients for hot pot and home cooking in our civilization."),
 
   ("LOC_HD_BUILD_RESOURCE_RICE_INDUSTRY_TEXT",                               "The ancestors of {1_CityName} dug canals, turning swamps into mirror-like rice paddies. Since then, rice meals and fish dishes have become daily fare."),
   ("LOC_HD_BUILD_RESOURCE_RICE_CORPORATION_TEXT",                            "Rice mills and grain companies in {1_CityName} have introduced precision milling technology, making the rice grains crystal clear."),
   ("LOC_HD_RESOURCE_RICE_BREWING_INDUSTRY_DESCRIPTION",                      "Brewers in {1_CityName} discovered that fermenting and saccharifying rice yields clear, sweet rice wine."),
   ("LOC_HD_RESOURCE_RICE_BREWING_CORPORATION_DESCRIPTION",                   "{1_CityName} sake, with its elegant taste, has become a fine choice for banquets in our civilization."),
-  ("LOC_HD_RESOURCE_RICE_CROPS_INDUSTRY_DESCRIPTION",                        "On the plains of {1_CityName}, waves of rice plants sway; the heavy ears of rice are the farmer`s greatest comfort."),
-  ("LOC_HD_RESOURCE_RICE_CROPS_CORPORATION_DESCRIPTION",                     "As one of our civilization`s granaries, {1_CityName}`s stable rice production ensures the food supply for hundreds of millions."),
+  ("LOC_HD_RESOURCE_RICE_STAPLE_INDUSTRY_DESCRIPTION",                       "On the plains of {1_CityName}, waves of rice plants sway; the heavy ears of rice are the farmer`s greatest comfort."),
+  ("LOC_HD_RESOURCE_RICE_STAPLE_CORPORATION_DESCRIPTION",                    "As one of our civilization`s granaries, {1_CityName}`s stable rice production ensures the food supply for hundreds of millions."),
 
   ("LOC_HD_BUILD_RESOURCE_SHEEP_INDUSTRY_TEXT",                              "Shepherds on the high plateaus of {1_CityName} spend all year chasing water and grass with their flocks of sheep, like white clouds."),
   ("LOC_HD_BUILD_RESOURCE_SHEEP_CORPORATION_TEXT",                           "Textile industrialists, eyeing the high-quality wool of {1_CityName}, have established large-scale woolen mills here."),
@@ -93,13 +93,13 @@ insert or replace into EnglishText (Tag, Text) values
   ("LOC_HD_BUILD_RESOURCE_WHEAT_CORPORATION_TEXT",                           "A large flour group has set up a storage and milling center in {1_CityName}, with the sound of mills never ceasing day or night."),
   ("LOC_HD_RESOURCE_WHEAT_BREWING_INDUSTRY_DESCRIPTION",                     "Monasteries in {1_CityName} carefully ferment surplus wheat to brew thirst-quenching ale."),
   ("LOC_HD_RESOURCE_WHEAT_BREWING_CORPORATION_DESCRIPTION",                  "The “Golden Ear” brewery in {1_CityName} innovatively uses hops, making craft beers that are all the rage in our civilization."),
-  ("LOC_HD_RESOURCE_WHEAT_CROPS_INDUSTRY_DESCRIPTION",                       "At harvest time, farmers in {1_CityName} mobilize the whole family to wield sickles, ensuring every grain is brought home."),
-  ("LOC_HD_RESOURCE_WHEAT_CROPS_CORPORATION_DESCRIPTION",                    "The aroma of the {1_CityName} bakery fills the entire block, as soft bread makes its way into thousands of homes."),
+  ("LOC_HD_RESOURCE_WHEAT_STAPLE_INDUSTRY_DESCRIPTION",                      "At harvest time, farmers in {1_CityName} mobilize the whole family to wield sickles, ensuring every grain is brought home."),
+  ("LOC_HD_RESOURCE_WHEAT_STAPLE_CORPORATION_DESCRIPTION",                   "The aroma of the {1_CityName} bakery fills the entire block, as soft bread makes its way into thousands of homes."),
 
   ("LOC_HD_BUILD_RESOURCE_CITRUS_INDUSTRY_TEXT",                             "On the gentle, humid slopes of {1_CityName}, citrus trees with green leaves and golden fruits are planted."),
   ("LOC_HD_BUILD_RESOURCE_CITRUS_CORPORATION_TEXT",                          "{1_CityName} has become a hub for cold chain logistics, rapidly distributing perishable citrus fruits."),
-  ("LOC_HD_RESOURCE_CITRUS_CUISINE_INDUSTRY_DESCRIPTION",                    "Housewives in {1_CityName} excel at making citrus peel into preserves and dried aged peel, turning freshness into depth."),
-  ("LOC_HD_RESOURCE_CITRUS_CUISINE_CORPORATION_DESCRIPTION",                 "{1_CityName} citrus jam and marmalade are exported across our civilization, becoming the perfect companion for breakfast toast."),
+  ("LOC_HD_RESOURCE_CITRUS_DELICACY_INDUSTRY_DESCRIPTION",                   "Housewives in {1_CityName} excel at making citrus peel into preserves and dried aged peel, turning freshness into depth."),
+  ("LOC_HD_RESOURCE_CITRUS_DELICACY_CORPORATION_DESCRIPTION",                "{1_CityName} citrus jam and marmalade are exported across our civilization, becoming the perfect companion for breakfast toast."),
   ("LOC_HD_RESOURCE_CITRUS_FRUIT_INDUSTRY_DESCRIPTION",                      "The bending branches heavy with honeyed tangerines are the taste of autumn in {1_CityName}; peel the thin skin, and your hands are filled with fragrance."),
   ("LOC_HD_RESOURCE_CITRUS_FRUIT_CORPORATION_DESCRIPTION",                   "The “Sweet Sun” citrus brand from {1_CityName} represents high-quality fresh sweetness in our civilization`s fruit market."),
 
@@ -245,8 +245,8 @@ insert or replace into EnglishText (Tag, Text) values
 
   ("LOC_HD_BUILD_RESOURCE_TRUFFLES_INDUSTRY_TEXT",                           "Under the oak forests of {1_CityName}, trained pigs and dogs can sniff out the unique aroma of truffles beneath the soil."),
   ("LOC_HD_BUILD_RESOURCE_TRUFFLES_CORPORATION_TEXT",                        "A trading group is responsible for organizing the harvest of truffles in {1_CityName} and quickly transporting this delicate delicacy via cold chain."),
-  ("LOC_HD_RESOURCE_TRUFFLES_CUISINE_INDUSTRY_DESCRIPTION",                  "The white truffle season in {1_CityName} attracts gourmands from around the world, with sky-high bids at auctions."),
-  ("LOC_HD_RESOURCE_TRUFFLES_CUISINE_CORPORATION_DESCRIPTION",               "{1_CityName} truffle risotto is all the rage in high-end restaurants in our civilization; experiencing it once is a taste peak."),
+  ("LOC_HD_RESOURCE_TRUFFLES_DELICACY_INDUSTRY_DESCRIPTION",                 "The white truffle season in {1_CityName} attracts gourmands from around the world, with sky-high bids at auctions."),
+  ("LOC_HD_RESOURCE_TRUFFLES_DELICACY_CORPORATION_DESCRIPTION",              "{1_CityName} truffle risotto is all the rage in high-end restaurants in our civilization; experiencing it once is a taste peak."),
   ("LOC_HD_RESOURCE_TRUFFLES_SEASONING_INDUSTRY_DESCRIPTION",                "Chefs in {1_CityName} only need to shave a few thin truffle slices to turn a simple scrambled egg into something incredibly luxurious."),
   ("LOC_HD_RESOURCE_TRUFFLES_SEASONING_CORPORATION_DESCRIPTION",             "{1_CityName} truffle oil and truffle salt allow home cooks in our civilization to easily create Michelin-starred dishes."),
 
@@ -324,15 +324,15 @@ insert or replace into EnglishText (Tag, Text) values
   ("LOC_HD_BUILD_RESOURCE_OLIVES_CORPORATION_TEXT",                          "An olive oil pressing factory has introduced temperature-controlled cold-pressing lines to ensure the highest quality of {1_CityName} olive oil."),
   ("LOC_HD_RESOURCE_OLIVES_OIL_INDUSTRY_DESCRIPTION",                        "Stone mills in {1_CityName} crush olives into golden, translucent liquid gold; dripping it on bread is an exquisite delight."),
   ("LOC_HD_RESOURCE_OLIVES_OIL_CORPORATION_DESCRIPTION",                     "{1_CityName} extra virgin olive oil, with its health benefits and flavor, has completely conquered our civilization`s culinary world."),
-  ("LOC_HD_RESOURCE_OLIVES_SEASONING_INDUSTRY_DESCRIPTION",                  "Pairing salted {1_CityName} olives with meals brings out the natural freshness of ingredients, core to Mediterranean-style cuisine."),
+  ("LOC_HD_RESOURCE_OLIVES_SEASONING_INDUSTRY_DESCRIPTION",                  "Pairing salted {1_CityName} olives with meals brings out the natural freshness of ingredients, core to Mediterranean-style delicacy."),
   ("LOC_HD_RESOURCE_OLIVES_SEASONING_CORPORATION_DESCRIPTION",               "Oil-cured {1_CityName} olive jars are the darlings of cold platters and appetizers at family gatherings in our civilization."),
 
   ("LOC_HD_BUILD_RESOURCE_TURTLES_INDUSTRY_TEXT",                            "On the white sandy beaches of {1_CityName}, under the moonlight, giant sea turtles crawl ashore to lay their eggs."),
   ("LOC_HD_BUILD_RESOURCE_TURTLES_CORPORATION_TEXT",                         "A sea turtle ecology research institute has recorded the complete life cycle of sea turtles in the shallows of {1_CityName}."),
   ("LOC_HD_RESOURCE_TURTLES_DECORATION_INDUSTRY_DESCRIPTION",                "Craftsmen in {1_CityName} polish and finish turtle shells, creating exquisite tortoiseshell combs and eyeglass frames."),
   ("LOC_HD_RESOURCE_TURTLES_DECORATION_CORPORATION_DESCRIPTION",             "The imitation tortoiseshell resin craft of {1_CityName} inherits ancient patterns, becoming a key element of retro fashion in our civilization."),
-  ("LOC_HD_RESOURCE_TURTLES_SEAFOOD_INDUSTRY_DESCRIPTION",                   "Within traditional allowances, indigenous people in {1_CityName} eat sea turtle meat; turtle soup is a rare delicacy."),
-  ("LOC_HD_RESOURCE_TURTLES_SEAFOOD_CORPORATION_DESCRIPTION",                "Traditional turtle soup from {1_CityName} has been revived in canned form, offering a taste window into the original marine culture of our civilization."),
+  ("LOC_HD_RESOURCE_TURTLES_AQUACULTURE_INDUSTRY_DESCRIPTION",               "Within traditional allowances, indigenous people in {1_CityName} eat sea turtle meat; turtle soup is a rare delicacy."),
+  ("LOC_HD_RESOURCE_TURTLES_AQUACULTURE_CORPORATION_DESCRIPTION",            "Traditional turtle soup from {1_CityName} has been revived in canned form, offering a taste window into the original marine culture of our civilization."),
 
   ("LOC_HD_BUILD_RESOURCE_C_HEAVENLY_HORSE_INDUSTRY_TEXT",                   "On the grasslands of {1_CityName}, horses that sweat blood race across the land, said to be descendants of celestial horses."),
   ("LOC_HD_BUILD_RESOURCE_C_HEAVENLY_HORSE_CORPORATION_TEXT",                "A selective breeding center in {1_CityName} uses modern genetics to preserve the excellent bloodlines of the Akhal-Teke horse."),
@@ -350,8 +350,8 @@ insert or replace into EnglishText (Tag, Text) values
 
   ("LOC_HD_BUILD_RESOURCE_MAIZE_INDUSTRY_TEXT",                              "The sun and fertile soil of {1_CityName} make corn stalks grow taller than a man, producing plump ears of grain."),
   ("LOC_HD_BUILD_RESOURCE_MAIZE_CORPORATION_TEXT",                           "A grain processing company has built a plant in {1_CityName}, converting corn into various food and industrial raw materials."),
-  ("LOC_HD_RESOURCE_MAIZE_CROPS_INDUSTRY_DESCRIPTION",                       "The markets of {1_CityName} are piled high with golden corn cobs, the staple food of locals."),
-  ("LOC_HD_RESOURCE_MAIZE_CROPS_CORPORATION_DESCRIPTION",                    "Corn flakes and puffed snacks flow from the assembly lines of {1_CityName}, becoming the favorite snack of children in our civilization."),
+  ("LOC_HD_RESOURCE_MAIZE_STAPLE_INDUSTRY_DESCRIPTION",                      "The markets of {1_CityName} are piled high with golden corn cobs, the staple food of locals."),
+  ("LOC_HD_RESOURCE_MAIZE_STAPLE_CORPORATION_DESCRIPTION",                   "Corn flakes and puffed snacks flow from the assembly lines of {1_CityName}, becoming the favorite snack of children in our civilization."),
   ("LOC_HD_RESOURCE_MAIZE_SEASONING_INDUSTRY_DESCRIPTION",                   "Elderly women in {1_CityName} use stone mortars to grind dried corn into uniquely flavored powdered seasoning."),
   ("LOC_HD_RESOURCE_MAIZE_SEASONING_CORPORATION_DESCRIPTION",                "Corn seasoning sauce produced in {1_CityName}, with its unique smoky spiciness, holds a place in our civilization`s culinary world."),
 
@@ -364,8 +364,8 @@ insert or replace into EnglishText (Tag, Text) values
 
   ("LOC_HD_BUILD_RESOURCE_SUK_CHEESE_INDUSTRY_TEXT",                         "The livestock of {1_CityName} produce fragrant milk, and the surplus is processed into various dairy products."),
   ("LOC_HD_BUILD_RESOURCE_SUK_CHEESE_CORPORATION_TEXT",                      "A dairy group has merged {1_CityName}`s traditional artisanal cheese-making with modern hygiene standards, launching it nationwide."),
-  ("LOC_HD_RESOURCE_SUK_CHEESE_CUISINE_INDUSTRY_DESCRIPTION",                "People in {1_CityName} grate cheese and sprinkle it over steaming noodles; rich and stringy, it brings pure happiness."),
-  ("LOC_HD_RESOURCE_SUK_CHEESE_CUISINE_CORPORATION_DESCRIPTION",             "A wheel of {1_CityName} Parmigiano-Reggiano is treated as a treasure in our civilization`s Italian restaurants."),
+  ("LOC_HD_RESOURCE_SUK_CHEESE_DELICACY_INDUSTRY_DESCRIPTION",               "People in {1_CityName} grate cheese and sprinkle it over steaming noodles; rich and stringy, it brings pure happiness."),
+  ("LOC_HD_RESOURCE_SUK_CHEESE_DELICACY_CORPORATION_DESCRIPTION",            "A wheel of {1_CityName} Parmigiano-Reggiano is treated as a treasure in our civilization`s Italian restaurants."),
   ("LOC_HD_RESOURCE_SUK_CHEESE_SEASONING_INDUSTRY_DESCRIPTION",              "The blue cheese of {1_CityName} is salty and pungent; just a little gives a whole dish soul."),
   ("LOC_HD_RESOURCE_SUK_CHEESE_SEASONING_CORPORATION_DESCRIPTION",           "{1_CityName} cheese powder and cheese sauce are the secret weapons of our civilization`s snack industry and fast food."),
 
@@ -392,8 +392,8 @@ insert or replace into EnglishText (Tag, Text) values
 
   ("LOC_HD_BUILD_RESOURCE_DLV_BISON_INDUSTRY_TEXT",                          "Herds of bison thunder across the great prairies of {1_CityName}, their hooves like rolling thunder; the indigenous people hunt them with reverence."),
   ("LOC_HD_BUILD_RESOURCE_DLV_BISON_CORPORATION_TEXT",                       "Ranchers in {1_CityName} have fenced and fattened bison, using scientific breeding to make the meat more succulent."),
-  ("LOC_HD_RESOURCE_DLV_BISON_CUISINE_INDUSTRY_DESCRIPTION",                 "On the grills of {1_CityName}, thick-cut bison meat sizzles—the taste of the earth."),
-  ("LOC_HD_RESOURCE_DLV_BISON_CUISINE_CORPORATION_DESCRIPTION",              "{1_CityName} bison steakhouse, with its bold style, attracts countless meat lovers in our civilization."),
+  ("LOC_HD_RESOURCE_DLV_BISON_DELICACY_INDUSTRY_DESCRIPTION",                "On the grills of {1_CityName}, thick-cut bison meat sizzles—the taste of the earth."),
+  ("LOC_HD_RESOURCE_DLV_BISON_DELICACY_CORPORATION_DESCRIPTION",             "{1_CityName} bison steakhouse, with its bold style, attracts countless meat lovers in our civilization."),
   ("LOC_HD_RESOURCE_DLV_BISON_LEATHER_INDUSTRY_DESCRIPTION",                 "Bison hide is thick and tough; artisans in {1_CityName} turn it into leather tents that can be passed down for generations."),
   ("LOC_HD_RESOURCE_DLV_BISON_LEATHER_CORPORATION_DESCRIPTION",              "Boots and belts made from {1_CityName} bison leather are a hallmark of rugged manliness in our civilization."),
 
@@ -457,8 +457,8 @@ insert or replace into EnglishText (Tag, Text) values
   ("LOC_HD_BUILD_RESOURCE_LEU_P0K_POTATOES_CORPORATION_TEXT",                "A food group has promoted mechanized potato cultivation in {1_CityName} and processes the harvested potatoes into various convenient foods."),
   ("LOC_HD_RESOURCE_LEU_P0K_POTATOES_BREWING_INDUSTRY_DESCRIPTION",          "People in {1_CityName} know how to use sprouted potatoes to brew spirits, driving away the harsh cold of the highlands."),
   ("LOC_HD_RESOURCE_LEU_P0K_POTATOES_BREWING_CORPORATION_DESCRIPTION",       "The “Fire Tuber” liquor from the {1_CityName} vodka distillery is famous in our civilization for its purity and heat."),
-  ("LOC_HD_RESOURCE_LEU_P0K_POTATOES_CROPS_INDUSTRY_DESCRIPTION",            "The farm cellars of {1_CityName} are piled high with potatoes—their confidence for surviving the winter."),
-  ("LOC_HD_RESOURCE_LEU_P0K_POTATOES_CROPS_CORPORATION_DESCRIPTION",         "Frozen french fries and mashed potato powder from factories in {1_CityName} have changed the fast-paced eating habits of our civilization."),
+  ("LOC_HD_RESOURCE_LEU_P0K_POTATOES_STAPLE_INDUSTRY_DESCRIPTION",           "The farm cellars of {1_CityName} are piled high with potatoes—their confidence for surviving the winter."),
+  ("LOC_HD_RESOURCE_LEU_P0K_POTATOES_STAPLE_CORPORATION_DESCRIPTION",        "Frozen french fries and mashed potato powder from factories in {1_CityName} have changed the fast-paced eating habits of our civilization."),
 
   ("LOC_HD_BUILD_RESOURCE_LEU_P0K_CAPYBARAS_INDUSTRY_TEXT",                  "In the swamps and along the rivers of {1_CityName} lives the world`s largest rodent—the gentle capybara."),
   ("LOC_HD_BUILD_RESOURCE_LEU_P0K_CAPYBARAS_CORPORATION_TEXT",               "A capybara farm has been established in {1_CityName} to exploit the value of their fur and docile nature."),
@@ -483,8 +483,8 @@ insert or replace into EnglishText (Tag, Text) values
 
   ("LOC_HD_BUILD_RESOURCE_LEU_P0K_QUINOA_INDUSTRY_TEXT",                     "Quinoa sways in the wind on the high plateaus of {1_CityName}; legend says it is the food of the gods."),
   ("LOC_HD_BUILD_RESOURCE_LEU_P0K_QUINOA_CORPORATION_TEXT",                  "A high-end food supermarket has signed contract farming agreements in {1_CityName}, packaging quinoa as a healthy grain for the world."),
-  ("LOC_HD_RESOURCE_LEU_P0K_QUINOA_CROPS_INDUSTRY_DESCRIPTION",              "Farmers in {1_CityName} cook quinoa into porridge and bread; this complete protein grain sustains life on the plateau."),
-  ("LOC_HD_RESOURCE_LEU_P0K_QUINOA_CROPS_CORPORATION_DESCRIPTION",           "{1_CityName} quinoa salads and grain bowls are viewed as energy staples by fitness enthusiasts and vegetarians in our civilization."),
+  ("LOC_HD_RESOURCE_LEU_P0K_QUINOA_STAPLE_INDUSTRY_DESCRIPTION",             "Farmers in {1_CityName} cook quinoa into porridge and bread; this complete protein grain sustains life on the plateau."),
+  ("LOC_HD_RESOURCE_LEU_P0K_QUINOA_STAPLE_CORPORATION_DESCRIPTION",          "{1_CityName} quinoa salads and grain bowls are viewed as energy staples by fitness enthusiasts and vegetarians in our civilization."),
   ("LOC_HD_RESOURCE_LEU_P0K_QUINOA_SEASONING_INDUSTRY_DESCRIPTION",          "Chefs in {1_CityName} grind quinoa into flour and mix it with spices to make a special seasoning sauce, perfect for meat."),
   ("LOC_HD_RESOURCE_LEU_P0K_QUINOA_SEASONING_CORPORATION_DESCRIPTION",       "{1_CityName} quinoa soy sauce and puffed quinoa grains, with their unique texture, enrich our civilization`s snack seasoning market."),
 
@@ -497,10 +497,10 @@ insert or replace into EnglishText (Tag, Text) values
 
   ("LOC_HD_BUILD_RESOURCE_SUK_SQUID_INDUSTRY_TEXT",                          "Fishermen in {1_CityName} use lights to lure squid that surface at night; the sea surface looks like a starry sky."),
   ("LOC_HD_BUILD_RESOURCE_SUK_SQUID_CORPORATION_TEXT",                       "A seafood company has equipped the fleets of {1_CityName} with deep-sea trawls, greatly increasing squid catches."),
-  ("LOC_HD_RESOURCE_SUK_SQUID_CUISINE_INDUSTRY_DESCRIPTION",                 "Chefs in {1_CityName} can cut squid into delicate wheat-ear patterns; stir-fried, it becomes wonderfully crispy and tender."),
-  ("LOC_HD_RESOURCE_SUK_SQUID_CUISINE_CORPORATION_DESCRIPTION",              "The {1_CityName} seafood theme restaurant`s signature is its secret-recipe calamari rings; reservations must be made a week in advance."),
-  ("LOC_HD_RESOURCE_SUK_SQUID_SEAFOOD_INDUSTRY_DESCRIPTION",                 "At the stalls by the {1_CityName} docks, strings of drying squid are always on display, savory and delicious."),
-  ("LOC_HD_RESOURCE_SUK_SQUID_SEAFOOD_CORPORATION_DESCRIPTION",              "Frozen squid from {1_CityName} is exported to all parts of our civilization, becoming a popular ingredient for street teppanyaki."),
+  ("LOC_HD_RESOURCE_SUK_SQUID_DELICACY_INDUSTRY_DESCRIPTION",                "Chefs in {1_CityName} can cut squid into delicate wheat-ear patterns; stir-fried, it becomes wonderfully crispy and tender."),
+  ("LOC_HD_RESOURCE_SUK_SQUID_DELICACY_CORPORATION_DESCRIPTION",             "The {1_CityName} seafood theme restaurant`s signature is its secret-recipe calamari rings; reservations must be made a week in advance."),
+  ("LOC_HD_RESOURCE_SUK_SQUID_AQUACULTURE_INDUSTRY_DESCRIPTION",             "At the stalls by the {1_CityName} docks, strings of drying squid are always on display, savory and delicious."),
+  ("LOC_HD_RESOURCE_SUK_SQUID_AQUACULTURE_CORPORATION_DESCRIPTION",          "Frozen squid from {1_CityName} is exported to all parts of our civilization, becoming a popular ingredient for street teppanyaki."),
 
   ("LOC_HD_BUILD_RESOURCE_SUK_SEALS_INDUSTRY_TEXT",                          "The icy shores of {1_CityName} are a paradise for seals; local indigenous people depend on them for food and fur."),
   ("LOC_HD_BUILD_RESOURCE_SUK_SEALS_CORPORATION_TEXT",                       "A marine biology institute in {1_CityName} protects seal populations and plans for the rational development of biological resources."),
@@ -518,17 +518,17 @@ insert or replace into EnglishText (Tag, Text) values
 
   ("LOC_HD_BUILD_RESOURCE_SUK_LOBSTER_INDUSTRY_TEXT",                        "Under the reefs off the coast of {1_CityName} hide majestic lobsters with large, powerful claws."),
   ("LOC_HD_BUILD_RESOURCE_SUK_LOBSTER_CORPORATION_TEXT",                     "Sailing boats for lobster fishing in {1_CityName} are a constant sight, providing jobs for tens of thousands of fishermen."),
-  ("LOC_HD_RESOURCE_SUK_LOBSTER_CUISINE_INDUSTRY_DESCRIPTION",               "Famous chefs in {1_CityName} pan-fry lobster in butter and drizzle it with special sauce—a famous showstopper dish."),
-  ("LOC_HD_RESOURCE_SUK_LOBSTER_CUISINE_CORPORATION_DESCRIPTION",            "The “Red Dragon” themed lobster burger from {1_CityName}, with its luxurious ingredients, has lines forming at influencer shops in our civilization."),
-  ("LOC_HD_RESOURCE_SUK_LOBSTER_SEAFOOD_INDUSTRY_DESCRIPTION",               "Lobsters fresh out of the water in the early morning in {1_CityName} are thrown directly into a pot and steamed, the meat firm and springy."),
-  ("LOC_HD_RESOURCE_SUK_LOBSTER_SEAFOOD_CORPORATION_DESCRIPTION",            "Frozen lobster tails from {1_CityName} bring affordable seafood feasts to inland supermarkets in our civilization."),
+  ("LOC_HD_RESOURCE_SUK_LOBSTER_DELICACY_INDUSTRY_DESCRIPTION",              "Famous chefs in {1_CityName} pan-fry lobster in butter and drizzle it with special sauce—a famous showstopper dish."),
+  ("LOC_HD_RESOURCE_SUK_LOBSTER_DELICACY_CORPORATION_DESCRIPTION",           "The “Red Dragon” themed lobster burger from {1_CityName}, with its luxurious ingredients, has lines forming at influencer shops in our civilization."),
+  ("LOC_HD_RESOURCE_SUK_LOBSTER_AQUACULTURE_INDUSTRY_DESCRIPTION",           "Lobsters fresh out of the water in the early morning in {1_CityName} are thrown directly into a pot and steamed, the meat firm and springy."),
+  ("LOC_HD_RESOURCE_SUK_LOBSTER_AQUACULTURE_CORPORATION_DESCRIPTION",        "Frozen lobster tails from {1_CityName} bring affordable seafood feasts to inland supermarkets in our civilization."),
 
   ("LOC_HD_BUILD_RESOURCE_SUK_RAYS_INDUSTRY_TEXT",                           "Stingrays glide like invisible carpets over the flat sandy seabed off the coast of {1_CityName}, only their protruding eyes visible."),
   ("LOC_HD_BUILD_RESOURCE_SUK_RAYS_CORPORATION_TEXT",                        "Dried stingray fins and skin from {1_CityName} have long been an inseparable part of our civilization`s famous and expensive dishes."),
-  ("LOC_HD_RESOURCE_SUK_RAYS_CUISINE_INDUSTRY_DESCRIPTION",                  "On the street teppanyaki griddles of {1_CityName}, stingray meat sizzles in sauce, perfect with beer."),
-  ("LOC_HD_RESOURCE_SUK_RAYS_CUISINE_CORPORATION_DESCRIPTION",               "{1_CityName} stingray meat patties, with their unique flavor, have become a novelty snack for air travelers in our civilization."),
-  ("LOC_HD_RESOURCE_SUK_RAYS_SEAFOOD_INDUSTRY_DESCRIPTION",                  "Fishermen in {1_CityName} dry the skirts of stingrays; when rehydrated, they are very gelatinous and smooth in texture."),
-  ("LOC_HD_RESOURCE_SUK_RAYS_SEAFOOD_CORPORATION_DESCRIPTION",               "Dried stingray fin from {1_CityName} is an important ingredient in dishes like “Buddha Jumps Over the Wall,” soft and fragrant."),
+  ("LOC_HD_RESOURCE_SUK_RAYS_DELICACY_INDUSTRY_DESCRIPTION",                 "On the street teppanyaki griddles of {1_CityName}, stingray meat sizzles in sauce, perfect with beer."),
+  ("LOC_HD_RESOURCE_SUK_RAYS_DELICACY_CORPORATION_DESCRIPTION",              "{1_CityName} stingray meat patties, with their unique flavor, have become a novelty snack for air travelers in our civilization."),
+  ("LOC_HD_RESOURCE_SUK_RAYS_AQUACULTURE_INDUSTRY_DESCRIPTION",              "Fishermen in {1_CityName} dry the skirts of stingrays; when rehydrated, they are very gelatinous and smooth in texture."),
+  ("LOC_HD_RESOURCE_SUK_RAYS_AQUACULTURE_CORPORATION_DESCRIPTION",           "Dried stingray fin from {1_CityName} is an important ingredient in dishes like “Buddha Jumps Over the Wall,” soft and fragrant."),
 
   ("LOC_HD_BUILD_RESOURCE_SUK_ABALONE_INDUSTRY_TEXT",                        "The reefs of {1_CityName}, constantly washed by rushing currents, are home to precious single-shell mollusks—abalone."),
   ("LOC_HD_BUILD_RESOURCE_SUK_ABALONE_CORPORATION_TEXT",                     "Aquatic scientists in our civilization have made bold strides, finally achieving artificial abalone cultivation in the waters of {1_CityName}."),
@@ -539,8 +539,8 @@ insert or replace into EnglishText (Tag, Text) values
 
   ("LOC_HD_BUILD_RESOURCE_SUK_CAVIAR_INDUSTRY_TEXT",                         "The river channels of {1_CityName} are spawning grounds for sturgeon; the black, shiny roe is a natural treasure."),
   ("LOC_HD_BUILD_RESOURCE_SUK_CAVIAR_CORPORATION_TEXT",                      "Farms in {1_CityName} use electrical stimulation to induce ovulation in sturgeon, enabling stable caviar production."),
-  ("LOC_HD_RESOURCE_SUK_CAVIAR_SEAFOOD_INDUSTRY_DESCRIPTION",                "{1_CityName} caviar grains are plump; they burst gently on the tongue, releasing the savory taste of the sea."),
-  ("LOC_HD_RESOURCE_SUK_CAVIAR_SEAFOOD_CORPORATION_DESCRIPTION",             "Canned {1_CityName} sturgeon caviar is exported, hailed as “black gold” at dining tables in our civilization."),
+  ("LOC_HD_RESOURCE_SUK_CAVIAR_AQUACULTURE_INDUSTRY_DESCRIPTION",            "{1_CityName} caviar grains are plump; they burst gently on the tongue, releasing the savory taste of the sea."),
+  ("LOC_HD_RESOURCE_SUK_CAVIAR_AQUACULTURE_CORPORATION_DESCRIPTION",         "Canned {1_CityName} sturgeon caviar is exported, hailed as “black gold” at dining tables in our civilization."),
   ("LOC_HD_RESOURCE_SUK_CAVIAR_SEASONING_INDUSTRY_DESCRIPTION",              "Chefs in {1_CityName} boldly use caviar as a seasoning; even with baked potatoes, it transforms the ordinary into magic."),
   ("LOC_HD_RESOURCE_SUK_CAVIAR_SEASONING_CORPORATION_DESCRIPTION",           "{1_CityName} caviar seasoning sauces and powders allow ordinary families in our civilization to taste luxury."),
 
@@ -616,8 +616,8 @@ insert or replace into EnglishText (Tag, Text) values
 
   ("LOC_HD_BUILD_RESOURCE_ALOE_INDUSTRY_TEXT",                               "On the arid lands of {1_CityName}, fleshy aloe vera grows tenaciously, like a desert oasis."),
   ("LOC_HD_BUILD_RESOURCE_ALOE_CORPORATION_TEXT",                            "A biotech company has established aloe vera plantations and gel extraction bases in {1_CityName}."),
-  ("LOC_HD_RESOURCE_ALOE_CUISINE_INDUSTRY_DESCRIPTION",                      "People in {1_CityName} dice the translucent gel of aloe vera and cook it with honey, creating a cooling, refreshing summer dessert."),
-  ("LOC_HD_RESOURCE_ALOE_CUISINE_CORPORATION_DESCRIPTION",                   "{1_CityName} aloe vera pulp yogurt is one of the healthiest and most popular snacks among young people in our civilization."),
+  ("LOC_HD_RESOURCE_ALOE_DELICACY_INDUSTRY_DESCRIPTION",                     "People in {1_CityName} dice the translucent gel of aloe vera and cook it with honey, creating a cooling, refreshing summer dessert."),
+  ("LOC_HD_RESOURCE_ALOE_DELICACY_CORPORATION_DESCRIPTION",                  "{1_CityName} aloe vera pulp yogurt is one of the healthiest and most popular snacks among young people in our civilization."),
   ("LOC_HD_RESOURCE_ALOE_MEDICINE_INDUSTRY_DESCRIPTION",                     "When burned or sunburned, every family in {1_CityName} will break off a piece of aloe to apply to the skin, providing instant relief."),
   ("LOC_HD_RESOURCE_ALOE_MEDICINE_CORPORATION_DESCRIPTION",                  "{1_CityName} aloe vera gel masks and burn creams are a must-have in thousands of medicine cabinets in our civilization."),
 
@@ -637,17 +637,17 @@ insert or replace into EnglishText (Tag, Text) values
 
   ("LOC_HD_BUILD_RESOURCE_CAVIAR_INDUSTRY_TEXT",                             "In the cold mountain spring streams of {1_CityName}, rainbow trout, like underwater rainbows, nimbly evade anglers."),
   ("LOC_HD_BUILD_RESOURCE_CAVIAR_CORPORATION_TEXT",                          "A cold-water fish farm uses the high-quality water source of {1_CityName} to promote net pen and flow-through farming of rainbow trout."),
-  ("LOC_HD_RESOURCE_CAVIAR_CUISINE_INDUSTRY_DESCRIPTION",                    "Smoking masters in {1_CityName} smoke rainbow trout over fruitwood until it turns golden red, oily and savory."),
-  ("LOC_HD_RESOURCE_CAVIAR_CUISINE_CORPORATION_DESCRIPTION",                 "Ready-to-eat {1_CityName} smoked trout strips are a popular protein-packed snack for outdoor enthusiasts in our civilization."),
-  ("LOC_HD_RESOURCE_CAVIAR_SEAFOOD_INDUSTRY_DESCRIPTION",                    "Freshly caught {1_CityName} rainbow trout, grilled directly over fire and sprinkled with coarse salt, is a heavenly delight."),
-  ("LOC_HD_RESOURCE_CAVIAR_SEAFOOD_CORPORATION_DESCRIPTION",                 "{1_CityName} rainbow trout sashimi is increasingly popular at inland Japanese restaurants in our civilization as an affordable alternative to salmon."),
+  ("LOC_HD_RESOURCE_CAVIAR_DELICACY_INDUSTRY_DESCRIPTION",                   "Smoking masters in {1_CityName} smoke rainbow trout over fruitwood until it turns golden red, oily and savory."),
+  ("LOC_HD_RESOURCE_CAVIAR_DELICACY_CORPORATION_DESCRIPTION",                "Ready-to-eat {1_CityName} smoked trout strips are a popular protein-packed snack for outdoor enthusiasts in our civilization."),
+  ("LOC_HD_RESOURCE_CAVIAR_AQUACULTURE_INDUSTRY_DESCRIPTION",                "Freshly caught {1_CityName} rainbow trout, grilled directly over fire and sprinkled with coarse salt, is a heavenly delight."),
+  ("LOC_HD_RESOURCE_CAVIAR_AQUACULTURE_CORPORATION_DESCRIPTION",             "{1_CityName} rainbow trout sashimi is increasingly popular at inland Japanese restaurants in our civilization as an affordable alternative to salmon."),
 
   ("LOC_HD_BUILD_RESOURCE_SALMON_INDUSTRY_TEXT",                             "In the swift, cold streams of {1_CityName}, schools of salmon swim upstream to complete their life cycle."),
   ("LOC_HD_BUILD_RESOURCE_SALMON_CORPORATION_TEXT",                          "Salmon farming cages have been laid out in the fjords of {1_CityName}, meticulously managing this delicious fish."),
-  ("LOC_HD_RESOURCE_SALMON_CUISINE_INDUSTRY_DESCRIPTION",                    "Smoked salmon workshops in {1_CityName} slowly smoke the fish over pinewood, giving it an oaky flavor."),
-  ("LOC_HD_RESOURCE_SALMON_CUISINE_CORPORATION_DESCRIPTION",                 "{1_CityName} smoked salmon sandwiches are all the rage in our civilization`s healthy eating circles and brunch tables."),
-  ("LOC_HD_RESOURCE_SALMON_SEAFOOD_INDUSTRY_DESCRIPTION",                    "Sliced {1_CityName} salmon sashimi has perfect marble-like fat marbling, melting in the mouth."),
-  ("LOC_HD_RESOURCE_SALMON_SEAFOOD_CORPORATION_DESCRIPTION",                 "Daily air-shipped chilled {1_CityName} salmon is the highest-rated sashimi at Japanese restaurants in our civilization."),
+  ("LOC_HD_RESOURCE_SALMON_DELICACY_INDUSTRY_DESCRIPTION",                   "Smoked salmon workshops in {1_CityName} slowly smoke the fish over pinewood, giving it an oaky flavor."),
+  ("LOC_HD_RESOURCE_SALMON_DELICACY_CORPORATION_DESCRIPTION",                "{1_CityName} smoked salmon sandwiches are all the rage in our civilization`s healthy eating circles and brunch tables."),
+  ("LOC_HD_RESOURCE_SALMON_AQUACULTURE_INDUSTRY_DESCRIPTION",                "Sliced {1_CityName} salmon sashimi has perfect marble-like fat marbling, melting in the mouth."),
+  ("LOC_HD_RESOURCE_SALMON_AQUACULTURE_CORPORATION_DESCRIPTION",             "Daily air-shipped chilled {1_CityName} salmon is the highest-rated sashimi at Japanese restaurants in our civilization."),
 
   ("LOC_HD_BUILD_RESOURCE_ALGAE_INDUSTRY_TEXT",                              "The cold waters of {1_CityName} are home to lush giant kelp forests, swaying with the waves like an underwater dragon palace."),
   ("LOC_HD_BUILD_RESOURCE_ALGAE_CORPORATION_TEXT",                           "A shallow area of the sea in {1_CityName} is covered with ropes, making it our civilization`s center for kelp farming."),
@@ -728,8 +728,8 @@ insert or replace into EnglishText (Tag, Text) values
 
   ("LOC_HD_BUILD_RESOURCE_HAM_INDUSTRY_TEXT",                                "The mountain winds of {1_CityName} blow over pig legs hanging from eaves, slowly fermenting into ruby-like raw ham."),
   ("LOC_HD_BUILD_RESOURCE_HAM_CORPORATION_TEXT",                             "A meat processing group has built a temperature- and humidity-controlled fresh pork aging cellar in {1_CityName} to mass-produce this delicacy."),
-  ("LOC_HD_RESOURCE_HAM_CUISINE_INDUSTRY_DESCRIPTION",                       "Thin as paper slices of {1_CityName} ham melt in the mouth, carrying a lingering aftertaste of acorns and time."),
-  ("LOC_HD_RESOURCE_HAM_CUISINE_CORPORATION_DESCRIPTION",                    "{1_CityName} Iberian-style ham is a perennial champion on our civilization`s list of high-end party foods and gifts."),
+  ("LOC_HD_RESOURCE_HAM_DELICACY_INDUSTRY_DESCRIPTION",                      "Thin as paper slices of {1_CityName} ham melt in the mouth, carrying a lingering aftertaste of acorns and time."),
+  ("LOC_HD_RESOURCE_HAM_DELICACY_CORPORATION_DESCRIPTION",                   "{1_CityName} Iberian-style ham is a perennial champion on our civilization`s list of high-end party foods and gifts."),
   ("LOC_HD_RESOURCE_HAM_OIL_INDUSTRY_DESCRIPTION",                           "People in {1_CityName} are adept at rendering the leftover fat from pork into aromatic lard for sautéing vegetables."),
   ("LOC_HD_RESOURCE_HAM_OIL_CORPORATION_DESCRIPTION",                        "{1_CityName} lard chili sauce, maximizing the richness of animal fat, is a magical noodle mixer in our civilization."),
 
@@ -758,20 +758,20 @@ insert or replace into EnglishText (Tag, Text) values
   ("LOC_HD_BUILD_RESOURCE_COD_CORPORATION_TEXT",                             "Large trawler processing ships operate in {1_CityName}, processing cod directly into frozen fillets onboard."),
   ("LOC_HD_RESOURCE_COD_MEDICINE_INDUSTRY_DESCRIPTION",                      "Fishermen in {1_CityName} carefully scrape pale yellow oil from cod livers to treat night blindness."),
   ("LOC_HD_RESOURCE_COD_MEDICINE_CORPORATION_DESCRIPTION",                   "{1_CityName} cod liver oil capsules are a memory of growth for a generation in our civilization, protecting bones and vision."),
-  ("LOC_HD_RESOURCE_COD_SEAFOOD_INDUSTRY_DESCRIPTION",                       "On the drying racks of {1_CityName}, split cod are hung to dry in the cold wind, becoming durable stockfish."),
-  ("LOC_HD_RESOURCE_COD_SEAFOOD_CORPORATION_DESCRIPTION",                    "{1_CityName} Arctic cod burger patties are an important staple in our civilization`s home freezers."),
+  ("LOC_HD_RESOURCE_COD_AQUACULTURE_INDUSTRY_DESCRIPTION",                   "On the drying racks of {1_CityName}, split cod are hung to dry in the cold wind, becoming durable stockfish."),
+  ("LOC_HD_RESOURCE_COD_AQUACULTURE_CORPORATION_DESCRIPTION",                "{1_CityName} Arctic cod burger patties are an important staple in our civilization`s home freezers."),
 
   ("LOC_HD_BUILD_RESOURCE_MACKEREL_INDUSTRY_TEXT",                           "The coastal waters of {1_CityName} often yield schools of silver-striped mackerel; fishing lights dot the night."),
   ("LOC_HD_BUILD_RESOURCE_MACKEREL_CORPORATION_TEXT",                        "Fish canneries and fishmeal processing plants have designed specialized production lines based on the fatty quality of {1_CityName} mackerel."),
   ("LOC_HD_RESOURCE_MACKEREL_MEDICINE_INDUSTRY_DESCRIPTION",                 "Old fishermen in {1_CityName} often eat fatty mackerel, believing it prevents heart disease in winter."),
   ("LOC_HD_RESOURCE_MACKEREL_MEDICINE_CORPORATION_DESCRIPTION",              "EPA capsules purified from {1_CityName} mackerel oil are star health supplements for regulating blood lipids in our civilization."),
-  ("LOC_HD_RESOURCE_MACKEREL_SEAFOOD_INDUSTRY_DESCRIPTION",                  "People in {1_CityName} pickle mackerel with vinegar and salt to make long-lasting vinegar-cured mackerel, unique in flavor."),
-  ("LOC_HD_RESOURCE_MACKEREL_SEAFOOD_CORPORATION_DESCRIPTION",               "{1_CityName} mackerel in tomato sauce is a classic taste for emergency supplies and outdoor camping in our civilization."),
+  ("LOC_HD_RESOURCE_MACKEREL_AQUACULTURE_INDUSTRY_DESCRIPTION",              "People in {1_CityName} pickle mackerel with vinegar and salt to make long-lasting vinegar-cured mackerel, unique in flavor."),
+  ("LOC_HD_RESOURCE_MACKEREL_AQUACULTURE_CORPORATION_DESCRIPTION",           "{1_CityName} mackerel in tomato sauce is a classic taste for emergency supplies and outdoor camping in our civilization."),
 
   ("LOC_HD_BUILD_RESOURCE_MUSSELS_INDUSTRY_TEXT",                            "On the wave-beaten reefs of {1_CityName}, dark, shiny mussels are densely attached."),
   ("LOC_HD_BUILD_RESOURCE_MUSSELS_CORPORATION_TEXT",                         "A shellfish farming company has used floating raft cultivation to multiply mussel production in {1_CityName} several times over."),
-  ("LOC_HD_RESOURCE_MUSSELS_CUISINE_INDUSTRY_DESCRIPTION",                   "Cooking mussels in {1_CityName} is extremely simple; just steam them with white wine, and the meat is sweet and succulent."),
-  ("LOC_HD_RESOURCE_MUSSELS_CUISINE_CORPORATION_DESCRIPTION",                "The {1_CityName} “Sea Kiss” mussel-themed restaurant offers diners the most authentic taste of the ocean breeze."),
+  ("LOC_HD_RESOURCE_MUSSELS_DELICACY_INDUSTRY_DESCRIPTION",                  "Cooking mussels in {1_CityName} is extremely simple; just steam them with white wine, and the meat is sweet and succulent."),
+  ("LOC_HD_RESOURCE_MUSSELS_DELICACY_CORPORATION_DESCRIPTION",               "The {1_CityName} “Sea Kiss” mussel-themed restaurant offers diners the most authentic taste of the ocean breeze."),
   ("LOC_HD_RESOURCE_MUSSELS_MARINE_PRODUCTS_INDUSTRY_DESCRIPTION",           "As the tide recedes, beachcombers in {1_CityName} quickly shovel mussels from the rocks into their baskets."),
   ("LOC_HD_RESOURCE_MUSSELS_MARINE_PRODUCTS_CORPORATION_DESCRIPTION",        "Quick-frozen mussel meat from {1_CityName} is a necessary ingredient for seafood pizza and Spanish paella in our civilization."),
 
@@ -784,10 +784,10 @@ insert or replace into EnglishText (Tag, Text) values
 
   ("LOC_HD_BUILD_RESOURCE_SEA_URCHIN_INDUSTRY_TEXT",                         "The intertidal reefs of {1_CityName} are covered with black, long-spined sea urchins; pry them open carefully, and golden treasure lies within."),
   ("LOC_HD_BUILD_RESOURCE_SEA_URCHIN_CORPORATION_TEXT",                      "A sea urchin processing plant in {1_CityName} shucks fresh urchins and flash-freezes the roe to lock in freshness."),
-  ("LOC_HD_RESOURCE_SEA_URCHIN_CUISINE_INDUSTRY_DESCRIPTION",                "Chefs in {1_CityName} mix sea urchin with eggs and cream to steam into sea urchin chawanmushi, incredibly smooth."),
-  ("LOC_HD_RESOURCE_SEA_URCHIN_CUISINE_CORPORATION_DESCRIPTION",             "{1_CityName} sea urchin sauce, with its rich creamy brininess, has become a new darling in our civilization`s molecular gastronomy scene."),
-  ("LOC_HD_RESOURCE_SEA_URCHIN_SEAFOOD_INDUSTRY_DESCRIPTION",                "The sea urchin roe of {1_CityName} carries a hint of oceanic sweetness; eating it with a spoon is the ultimate treat for the palate."),
-  ("LOC_HD_RESOURCE_SEA_URCHIN_SEAFOOD_CORPORATION_DESCRIPTION",             "Canned and frozen sea urchin roe from {1_CityName} is a must-have inventory for high-end sushi restaurants and private chefs in our civilization."),
+  ("LOC_HD_RESOURCE_SEA_URCHIN_DELICACY_INDUSTRY_DESCRIPTION",               "Chefs in {1_CityName} mix sea urchin with eggs and cream to steam into sea urchin chawanmushi, incredibly smooth."),
+  ("LOC_HD_RESOURCE_SEA_URCHIN_DELICACY_CORPORATION_DESCRIPTION",            "{1_CityName} sea urchin sauce, with its rich creamy brininess, has become a new darling in our civilization`s molecular gastronomy scene."),
+  ("LOC_HD_RESOURCE_SEA_URCHIN_AQUACULTURE_INDUSTRY_DESCRIPTION",            "The sea urchin roe of {1_CityName} carries a hint of oceanic sweetness; eating it with a spoon is the ultimate treat for the palate."),
+  ("LOC_HD_RESOURCE_SEA_URCHIN_AQUACULTURE_CORPORATION_DESCRIPTION",         "Canned and frozen sea urchin roe from {1_CityName} is a must-have inventory for high-end sushi restaurants and private chefs in our civilization."),
 
   ("LOC_HD_BUILD_RESOURCE_ORCA_INDUSTRY_TEXT",                               "In the icy waters off {1_CityName}, pods of black-and-white orcas leap high, the ocean`s top predators."),
   ("LOC_HD_BUILD_RESOURCE_ORCA_CORPORATION_TEXT",                            "A polar yacht company uses {1_CityName} as its home port, organizing eco-friendly whale-watching tours, keeping a strict distance."),
@@ -819,8 +819,8 @@ insert or replace into EnglishText (Tag, Text) values
 
   ("LOC_HD_BUILD_RESOURCE_MUSHROOMS_INDUSTRY_TEXT",                          "On the lush grasslands of {1_CityName}, pure white Tricholoma mushrooms emerge after rain, and herders compete to pick them."),
   ("LOC_HD_BUILD_RESOURCE_MUSHROOMS_CORPORATION_TEXT",                       "An edible fungus company purchases wild Tricholoma from herders on the {1_CityName} grasslands, processing them into canned and dried slices."),
-  ("LOC_HD_RESOURCE_MUSHROOMS_CUISINE_INDUSTRY_DESCRIPTION",                 "People in {1_CityName} boil Tricholoma in plain water; the savory broth surpasses chicken soup."),
-  ("LOC_HD_RESOURCE_MUSHROOMS_CUISINE_CORPORATION_DESCRIPTION",              "{1_CityName} grassland white Tricholoma sauce, with its extreme umami, has become a premium product in our civilization."),
+  ("LOC_HD_RESOURCE_MUSHROOMS_DELICACY_INDUSTRY_DESCRIPTION",                "People in {1_CityName} boil Tricholoma in plain water; the savory broth surpasses chicken soup."),
+  ("LOC_HD_RESOURCE_MUSHROOMS_DELICACY_CORPORATION_DESCRIPTION",             "{1_CityName} grassland white Tricholoma sauce, with its extreme umami, has become a premium product in our civilization."),
   ("LOC_HD_RESOURCE_MUSHROOMS_MEDICINE_INDUSTRY_DESCRIPTION",                "Mongolian doctors in {1_CityName} believe Tricholoma can relax muscles, promote blood circulation, and lower blood lipids, often using it in medicinal diets."),
   ("LOC_HD_RESOURCE_MUSHROOMS_MEDICINE_CORPORATION_DESCRIPTION",             "{1_CityName} Tricholoma polysaccharide capsules are in high demand in our civilization`s health product market."),
 
@@ -863,22 +863,22 @@ insert or replace into EnglishText (Tag, Text) values
   ("LOC_HD_BUILD_RESOURCE_BARLEY_CORPORATION_TEXT",                          "The local government of {1_CityName} strongly promotes the highland barley processing industry, striving to solve the livelihood problems of plateau farmers."),
   ("LOC_HD_RESOURCE_BARLEY_BREWING_INDUSTRY_DESCRIPTION",                    "Breweries in {1_CityName} use highland barley and snowmelt to distill a fierce, clear spirit."),
   ("LOC_HD_RESOURCE_BARLEY_BREWING_CORPORATION_DESCRIPTION",                 "“Snow Mountain Soul” liquor from the {1_CityName} highland barley distillery is a new star in our civilization`s high-strength liquor market."),
-  ("LOC_HD_RESOURCE_BARLEY_CROPS_INDUSTRY_DESCRIPTION",                      "Farmers in {1_CityName} roast and grind highland barley into tsampa, their energy source for pilgrimages and work."),
-  ("LOC_HD_RESOURCE_BARLEY_CROPS_CORPORATION_DESCRIPTION",                   "{1_CityName} highland barley flakes and biscuits are brought to breakfast tables in our civilization, offering the fragrance of plateau grain."),
+  ("LOC_HD_RESOURCE_BARLEY_STAPLE_INDUSTRY_DESCRIPTION",                     "Farmers in {1_CityName} roast and grind highland barley into tsampa, their energy source for pilgrimages and work."),
+  ("LOC_HD_RESOURCE_BARLEY_STAPLE_CORPORATION_DESCRIPTION",                  "{1_CityName} highland barley flakes and biscuits are brought to breakfast tables in our civilization, offering the fragrance of plateau grain."),
 
   ("LOC_HD_BUILD_RESOURCE_POTATO_INDUSTRY_TEXT",                             "Sweet potato vines grow wildly, forming plump tubers underground on the farms of {1_CityName}, saving many from famine."),
   ("LOC_HD_BUILD_RESOURCE_POTATO_CORPORATION_TEXT",                          "The local government of {1_CityName} vigorously promotes the processing potential of sweet potatoes, producing starch, noodles, and snacks to increase farmers` income."),
-  ("LOC_HD_RESOURCE_POTATO_CROPS_INDUSTRY_DESCRIPTION",                      "Children in {1_CityName} look forward most to the street roast sweet potato stall; peel the burnt skin and it`s scalding hot and sweet."),
-  ("LOC_HD_RESOURCE_POTATO_CROPS_CORPORATION_DESCRIPTION",                   "Frozen semi-finished roast sweet potatoes from {1_CityName} allow urbanites in our civilization to relive their childhood in the microwave."),
-  ("LOC_HD_RESOURCE_POTATO_CUISINE_INDUSTRY_DESCRIPTION",                    "People in {1_CityName} grind sweet potatoes into pulp, then drain into smooth noodles; paired with sour and spicy soup, it`s a divine flavor."),
-  ("LOC_HD_RESOURCE_POTATO_CUISINE_CORPORATION_DESCRIPTION",                 "Dried sweet potato strips and purple sweet potato snacks from {1_CityName}, with their natural sweetness and chewiness, have stirred up a whirlwind among white-collar workers in our civilization."),
+  ("LOC_HD_RESOURCE_POTATO_STAPLE_INDUSTRY_DESCRIPTION",                     "Children in {1_CityName} look forward most to the street roast sweet potato stall; peel the burnt skin and it`s scalding hot and sweet."),
+  ("LOC_HD_RESOURCE_POTATO_STAPLE_CORPORATION_DESCRIPTION",                  "Frozen semi-finished roast sweet potatoes from {1_CityName} allow urbanites in our civilization to relive their childhood in the microwave."),
+  ("LOC_HD_RESOURCE_POTATO_DELICACY_INDUSTRY_DESCRIPTION",                   "People in {1_CityName} grind sweet potatoes into pulp, then drain into smooth noodles; paired with sour and spicy soup, it`s a divine flavor."),
+  ("LOC_HD_RESOURCE_POTATO_DELICACY_CORPORATION_DESCRIPTION",                "Dried sweet potato strips and purple sweet potato snacks from {1_CityName}, with their natural sweetness and chewiness, have stirred up a whirlwind among white-collar workers in our civilization."),
 
   ("LOC_HD_BUILD_RESOURCE_SORGHUM_INDUSTRY_TEXT",                            "Red sorghum heads grow tenaciously in the drylands of {1_CityName}, like burning torches."),
   ("LOC_HD_BUILD_RESOURCE_SORGHUM_CORPORATION_TEXT",                         "A distilling group has established a sorghum cultivation base in {1_CityName}, exclusively supplying raw materials for its famous liquor production."),
   ("LOC_HD_RESOURCE_SORGHUM_BREWING_INDUSTRY_DESCRIPTION",                   "Distilleries in {1_CityName} use Daqu to ferment sorghum, distilling a pungent, aromatic Chinese baijiu."),
   ("LOC_HD_RESOURCE_SORGHUM_BREWING_CORPORATION_DESCRIPTION",                "{1_CityName} sorghum baijiu, with its rich cellar aroma and long, complex finish, has won top awards at our civilization`s liquor competitions."),
-  ("LOC_HD_RESOURCE_SORGHUM_CROPS_INDUSTRY_DESCRIPTION",                     "People in {1_CityName} grind sorghum and steam it into red cat`s ear noodles, dipped in sour and spicy sauce—a true homestyle taste."),
-  ("LOC_HD_RESOURCE_SORGHUM_CROPS_CORPORATION_DESCRIPTION",                  "{1_CityName} sorghum grain and feed processing industry provide a solid backbone for our civilization`s animal husbandry and dining tables."),
+  ("LOC_HD_RESOURCE_SORGHUM_STAPLE_INDUSTRY_DESCRIPTION",                    "People in {1_CityName} grind sorghum and steam it into red cat`s ear noodles, dipped in sour and spicy sauce—a true homestyle taste."),
+  ("LOC_HD_RESOURCE_SORGHUM_STAPLE_CORPORATION_DESCRIPTION",                 "{1_CityName} sorghum grain and feed processing industry provide a solid backbone for our civilization`s animal husbandry and dining tables."),
 
   ("LOC_HD_BUILD_RESOURCE_STRAWBERRY_INDUSTRY_TEXT",                         "In the strawberry fields of {1_CityName}, bright red, delicate heart-shaped berries hide under lush green leaves."),
   ("LOC_HD_BUILD_RESOURCE_STRAWBERRY_CORPORATION_TEXT",                      "An agricultural cooperative has popularized elevated substrate cultivation in the villages of {1_CityName}; the yield of pesticide-free strawberries increases year by year."),
@@ -917,8 +917,8 @@ insert or replace into LocalizedText (Language, Tag, Text) values
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_BANANAS_INDUSTRY_TEXT",                            "{1_CityName}富有智慧的劳动人民从杂草中选育出了多种香蕉。现在是时候选取良种播种了。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_BANANAS_CORPORATION_TEXT",                         "{1_CityName}产的香蕉味道甘美却保存不便。食品加工厂计划用这些材料制作便于运输和出售的饮料和食品。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_BANANAS_CROPS_INDUSTRY_DESCRIPTION",                     "{1_CityName}林中的居民早已习惯将大蕉作为主食。在此地的林中大规模栽培大蕉可以充分利用土地。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_BANANAS_CROPS_CORPORATION_DESCRIPTION",                  "商业化的大蕉种植园使{1_CityName}的林地得到了深度开发。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_BANANAS_STAPLE_INDUSTRY_DESCRIPTION",                    "{1_CityName}林中的居民早已习惯将大蕉作为主食。在此地的林中大规模栽培大蕉可以充分利用土地。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_BANANAS_STAPLE_CORPORATION_DESCRIPTION",                 "商业化的大蕉种植园使{1_CityName}的林地得到了深度开发。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_BANANAS_FRUIT_INDUSTRY_DESCRIPTION",                     "{1_CityName}的地方官向您的宫廷进贡香蕉用于制作夏日果盘。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_BANANAS_FRUIT_CORPORATION_DESCRIPTION",                  "随着成熟的运输体系建立，{1_CityName}所产的香甜香蕉将走进我国的千家万户。"),
 
@@ -938,10 +938,10 @@ insert or replace into LocalizedText (Language, Tag, Text) values
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_CRABS_INDUSTRY_TEXT",                              "每到退潮，{1_CityName}城外的滩涂上便随处可见横行觅食的螃蟹，村民提桶拾取。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_CRABS_CORPORATION_TEXT",                           "{1_CityName}的捕蟹船队配备了最新的冷藏设备，将鲜美海产送往远方。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_CRABS_CUISINE_INDUSTRY_DESCRIPTION",                     "{1_CityName}的厨师精心研究出多种烹蟹之法，引得四方食客慕名而来。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_CRABS_CUISINE_CORPORATION_DESCRIPTION",                  "以{1_CityName}命名的蟹宴连锁店在我国遍地开花，令人垂涎的香气弥漫街巷。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_CRABS_SEAFOOD_INDUSTRY_DESCRIPTION",                     "{1_CityName}的渔船归来时，船舱里满是肥壮的螃蟹，为港口带来勃勃生机。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_CRABS_SEAFOOD_CORPORATION_DESCRIPTION",                  "蟹肉罐头和冷冻蟹腿从{1_CityName}启程，成为我国餐桌上的海味佳肴。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_CRABS_DELICACY_INDUSTRY_DESCRIPTION",                    "{1_CityName}的厨师精心研究出多种烹蟹之法，引得四方食客慕名而来。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_CRABS_DELICACY_CORPORATION_DESCRIPTION",                 "以{1_CityName}命名的蟹宴连锁店在我国遍地开花，令人垂涎的香气弥漫街巷。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_CRABS_AQUACULTURE_INDUSTRY_DESCRIPTION",                 "{1_CityName}的渔船归来时，船舱里满是肥壮的螃蟹，为港口带来勃勃生机。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_CRABS_AQUACULTURE_CORPORATION_DESCRIPTION",              "蟹肉罐头和冷冻蟹腿从{1_CityName}启程，成为我国餐桌上的海味佳肴。"),
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_DEER_INDUSTRY_TEXT",                               "{1_CityName}外围的苍翠林地中，优雅的鹿群如同森林的精灵，一直被猎户尊崇。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_DEER_CORPORATION_TEXT",                            "为了保护野生鹿群同时满足市场需求，{1_CityName}建立了专门的驯鹿牧场。"),
@@ -952,17 +952,17 @@ insert or replace into LocalizedText (Language, Tag, Text) values
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_FISH_INDUSTRY_TEXT",                               "每年春季，成群银白的鲅鱼回游至{1_CityName}近海，渔民们早已理好渔网，等待这场一年一度的丰收。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_FISH_CORPORATION_TEXT",                            "远洋捕捞公司与冷链加工厂在{1_CityName}落户，将鲅鱼速冻切片，源源不断送往内陆市场。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_FISH_CUISINE_INDUSTRY_DESCRIPTION",                      "{1_CityName}的厨子将鲅鱼剁成鱼蓉，挤成洁白莹润的鱼面，一碗鱼面鲜掉眉毛。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_FISH_CUISINE_CORPORATION_DESCRIPTION",                   "{1_CityName}马鲛鱼馄饨与鱼饺子，凭借独特的弹嫩口感，在我国速冻食品界脱颖而出。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_FISH_SEAFOOD_INDUSTRY_DESCRIPTION",                      "{1_CityName}港口的早市上，新鲜的鲅鱼在碎冰上闪着银光，懂行的主顾一早就来抢购。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_FISH_SEAFOOD_CORPORATION_DESCRIPTION",                   "{1_CityName}出品的鲅鱼片与鱼丸，弹牙鲜美，成为我国火锅与家常菜的人气食材。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_FISH_DELICACY_INDUSTRY_DESCRIPTION",                     "{1_CityName}的厨子将鲅鱼剁成鱼蓉，挤成洁白莹润的鱼面，一碗鱼面鲜掉眉毛。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_FISH_DELICACY_CORPORATION_DESCRIPTION",                  "{1_CityName}马鲛鱼馄饨与鱼饺子，凭借独特的弹嫩口感，在我国速冻食品界脱颖而出。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_FISH_AQUACULTURE_INDUSTRY_DESCRIPTION",                  "{1_CityName}港口的早市上，新鲜的鲅鱼在碎冰上闪着银光，懂行的主顾一早就来抢购。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_FISH_AQUACULTURE_CORPORATION_DESCRIPTION",               "{1_CityName}出品的鲅鱼片与鱼丸，弹牙鲜美，成为我国火锅与家常菜的人气食材。"),
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_RICE_INDUSTRY_TEXT",                               "{1_CityName}的先民开凿水渠，将沼泽变为镜子般的稻田，自此饭稻羹鱼成为日常。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_RICE_CORPORATION_TEXT",                            "{1_CityName}的碾米厂和粮食公司引进精磨技术，让米粒变得晶莹剔透。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_RICE_BREWING_INDUSTRY_DESCRIPTION",                      "{1_CityName}的酿酒师发现将大米糖化发酵后，能得到清冽甘醇的米酒。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_RICE_BREWING_CORPORATION_DESCRIPTION",                   "{1_CityName}清酒以其清雅口感成为我国宴请的佳品。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_RICE_CROPS_INDUSTRY_DESCRIPTION",                        "{1_CityName}平原上稻浪翻滚，沉甸甸的稻穗是农人最好的慰藉。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_RICE_CROPS_CORPORATION_DESCRIPTION",                     "{1_CityName}作为我国的粮仓之一，稳定的水稻产量保障了亿万人口的饭碗。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_RICE_STAPLE_INDUSTRY_DESCRIPTION",                       "{1_CityName}平原上稻浪翻滚，沉甸甸的稻穗是农人最好的慰藉。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_RICE_STAPLE_CORPORATION_DESCRIPTION",                    "{1_CityName}作为我国的粮仓之一，稳定的水稻产量保障了亿万人口的饭碗。"),
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_SHEEP_INDUSTRY_TEXT",                              "{1_CityName}高原上的牧羊人，终年赶着白云般的羊群追逐水草。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_SHEEP_CORPORATION_TEXT",                           "纺织工业家看中了{1_CityName}的优质羊毛，在此设立大规模毛纺厂。"),
@@ -982,13 +982,13 @@ insert or replace into LocalizedText (Language, Tag, Text) values
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_WHEAT_CORPORATION_TEXT",                           "大型面粉集团在{1_CityName}设立了仓储与研磨中心，磨坊的声响日夜不息。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_WHEAT_BREWING_INDUSTRY_DESCRIPTION",                     "{1_CityName}的修道院将多余的小麦精心发酵，酿出解渴提神的麦酒。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_WHEAT_BREWING_CORPORATION_DESCRIPTION",                  "{1_CityName}的“金穗”啤酒厂创新采用啤酒花，酿出的精酿啤酒风靡我国。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_WHEAT_CROPS_INDUSTRY_DESCRIPTION",                       "{1_CityName}的农民每逢收割季节，便全家出动挥镰割麦，颗粒归仓。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_WHEAT_CROPS_CORPORATION_DESCRIPTION",                    "{1_CityName}面包厂的香气弥漫整个街区，松软的面包由此进入千家万户。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_WHEAT_STAPLE_INDUSTRY_DESCRIPTION",                      "{1_CityName}的农民每逢收割季节，便全家出动挥镰割麦，颗粒归仓。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_WHEAT_STAPLE_CORPORATION_DESCRIPTION",                   "{1_CityName}面包厂的香气弥漫整个街区，松软的面包由此进入千家万户。"),
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_CITRUS_INDUSTRY_TEXT",                             "{1_CityName}温和湿润的山坡上，栽满了一棵棵绿叶金果的柑橘树。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_CITRUS_CORPORATION_TEXT",                          "{1_CityName}成为了冷链物流的枢纽，将容易腐烂的柑橘快速分销。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_CITRUS_CUISINE_INDUSTRY_DESCRIPTION",                    "{1_CityName}主妇善于用柑橘皮制作蜜饯和陈皮，化清鲜为醇厚。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_CITRUS_CUISINE_CORPORATION_DESCRIPTION",                 "{1_CityName}柑橘果酱罐头出口至我国，是早餐吐司的完美伴侣。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_CITRUS_DELICACY_INDUSTRY_DESCRIPTION",                   "{1_CityName}主妇善于用柑橘皮制作蜜饯和陈皮，化清鲜为醇厚。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_CITRUS_DELICACY_CORPORATION_DESCRIPTION",                "{1_CityName}柑橘果酱罐头出口至我国，是早餐吐司的完美伴侣。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_CITRUS_FRUIT_INDUSTRY_DESCRIPTION",                      "压弯枝头的蜜橘是{1_CityName}秋天的味道，剥开薄皮，满手都是香气。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_CITRUS_FRUIT_CORPORATION_DESCRIPTION",                   "{1_CityName}品牌的“甜太阳”柑橘，在我国水果市场上代表着高品质的鲜甜。"),
 
@@ -1134,8 +1134,8 @@ insert or replace into LocalizedText (Language, Tag, Text) values
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_TRUFFLES_INDUSTRY_TEXT",                           "{1_CityName}的橡树林下，经过训练的猪和狗能嗅到泥土下松露散发的异香。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_TRUFFLES_CORPORATION_TEXT",                        "贸易集团负责组织{1_CityName}松露的采集，并通过冷链将这娇贵的美味快速运输。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_TRUFFLES_CUISINE_INDUSTRY_DESCRIPTION",                  "{1_CityName}白色松露季吸引了全球的老饕，拍卖会上频频喊出天价。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_TRUFFLES_CUISINE_CORPORATION_DESCRIPTION",               "{1_CityName}松露烩饭风靡我国的高档餐厅，体验一次可称味觉巅峰。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_TRUFFLES_DELICACY_INDUSTRY_DESCRIPTION",                 "{1_CityName}白色松露季吸引了全球的老饕，拍卖会上频频喊出天价。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_TRUFFLES_DELICACY_CORPORATION_DESCRIPTION",              "{1_CityName}松露烩饭风靡我国的高档餐厅，体验一次可称味觉巅峰。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_TRUFFLES_SEASONING_INDUSTRY_DESCRIPTION",                "{1_CityName}的厨师仅削几片松露薄片，就能让普通的炒蛋变得无比奢华。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_TRUFFLES_SEASONING_CORPORATION_DESCRIPTION",             "{1_CityName}松露油和松露盐，让我国的家庭主妇也能轻松做出星级料理。"),
 
@@ -1220,8 +1220,8 @@ insert or replace into LocalizedText (Language, Tag, Text) values
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_TURTLES_CORPORATION_TEXT",                         "海龟生态研究所在{1_CityName}的浅滩记录了完整的海龟生活史。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_TURTLES_DECORATION_INDUSTRY_DESCRIPTION",                "{1_CityName}匠人将龟甲打磨抛光，制作成精美的玳瑁梳子和眼镜框。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_TURTLES_DECORATION_CORPORATION_DESCRIPTION",             "{1_CityName}仿玳瑁树脂工艺继承了古法纹理，成为我国复古时尚的关键元素。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_TURTLES_SEAFOOD_INDUSTRY_DESCRIPTION",                   "在土著传统允许下，{1_CityName}人以海龟肉为食，龟汤是难得的美味。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_TURTLES_SEAFOOD_CORPORATION_DESCRIPTION",                "{1_CityName}的传统龟汤罐头被复原，成为我国了解原始海洋文化的味觉窗口。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_TURTLES_AQUACULTURE_INDUSTRY_DESCRIPTION",               "在土著传统允许下，{1_CityName}人以海龟肉为食，龟汤是难得的美味。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_TURTLES_AQUACULTURE_CORPORATION_DESCRIPTION",            "{1_CityName}的传统龟汤罐头被复原，成为我国了解原始海洋文化的味觉窗口。"),
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_C_HEAVENLY_HORSE_INDUSTRY_TEXT",                   "{1_CityName}的草原上奔跑着流汗如血的宝马，相传是天马的后代。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_C_HEAVENLY_HORSE_CORPORATION_TEXT",                "良种马繁育中心在{1_CityName}利用现代遗传学，保持汗血马的优秀血统。"),
@@ -1239,8 +1239,8 @@ insert or replace into LocalizedText (Language, Tag, Text) values
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_MAIZE_INDUSTRY_TEXT",                              "{1_CityName}的烈日与沃土使玉米秆长得比人还高，结出饱满的苞谷。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_MAIZE_CORPORATION_TEXT",                           "粮食加工企业在{1_CityName}建厂，将玉米转化为各类食品与工业原料。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_MAIZE_CROPS_INDUSTRY_DESCRIPTION",                       "{1_CityName}的集市上堆满了金黄色的玉米棒，是当地人的主食。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_MAIZE_CROPS_CORPORATION_DESCRIPTION",                    "玉米片与膨化食品从{1_CityName}的流水线涌出，成为我国儿童最爱的零食。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_MAIZE_STAPLE_INDUSTRY_DESCRIPTION",                      "{1_CityName}的集市上堆满了金黄色的玉米棒，是当地人的主食。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_MAIZE_STAPLE_CORPORATION_DESCRIPTION",                   "玉米片与膨化食品从{1_CityName}的流水线涌出，成为我国儿童最爱的零食。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_MAIZE_SEASONING_INDUSTRY_DESCRIPTION",                   "{1_CityName}的老妇人用石臼捣碎干玉米，制成独特风味的粉末调料。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_MAIZE_SEASONING_CORPORATION_DESCRIPTION",                "{1_CityName}生产的玉米调味酱凭借其独特的烟熏辣味，在我国烹饪界占据一席之地。"),
 
@@ -1253,8 +1253,8 @@ insert or replace into LocalizedText (Language, Tag, Text) values
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_SUK_CHEESE_INDUSTRY_TEXT",                         "{1_CityName}的牲畜生产香醇的乳汁，富裕的部分被加工为各种奶制品。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_SUK_CHEESE_CORPORATION_TEXT",                      "乳制品集团将{1_CityName}的传统手工奶酪技艺与现代卫生标准融合，推向全国。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_CHEESE_CUISINE_INDUSTRY_DESCRIPTION",                "{1_CityName}人将奶酪擦碎了撒在热气腾腾的面条上，浓郁拉丝，幸福感满满。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_CHEESE_CUISINE_CORPORATION_DESCRIPTION",             "{1_CityName}帕尔马风干酪车轮，在我国的意式餐厅里被当作镇店之宝。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_CHEESE_DELICACY_INDUSTRY_DESCRIPTION",               "{1_CityName}人将奶酪擦碎了撒在热气腾腾的面条上，浓郁拉丝，幸福感满满。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_CHEESE_DELICACY_CORPORATION_DESCRIPTION",            "{1_CityName}帕尔马风干酪车轮，在我国的意式餐厅里被当作镇店之宝。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_CHEESE_SEASONING_INDUSTRY_DESCRIPTION",              "{1_CityName}的蓝纹奶酪滋味咸鲜刺激，只需一点，整道菜就有了灵魂。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_CHEESE_SEASONING_CORPORATION_DESCRIPTION",           "{1_CityName}乳酪粉和奶酪酱，是我国零食工业和快餐业美味的秘密武器。"),
 
@@ -1281,8 +1281,8 @@ insert or replace into LocalizedText (Language, Tag, Text) values
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_DLV_BISON_INDUSTRY_TEXT",                          "成群的野牛奔过{1_CityName}的大草原，轰隆声如雷，原住民敬畏地猎取它们。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_DLV_BISON_CORPORATION_TEXT",                       "{1_CityName}的牧场主围栏育肥野牛，通过科学饲养让野牛肉质更为肥美。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_DLV_BISON_CUISINE_INDUSTRY_DESCRIPTION",                 "{1_CityName}的烤肉架上，厚切的野牛肉滋滋作响，这是大地的滋味。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_DLV_BISON_CUISINE_CORPORATION_DESCRIPTION",              "{1_CityName}野牛肉牛排馆，以其豪放的风格吸引了我国无数的肉食爱好者。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_DLV_BISON_DELICACY_INDUSTRY_DESCRIPTION",                "{1_CityName}的烤肉架上，厚切的野牛肉滋滋作响，这是大地的滋味。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_DLV_BISON_DELICACY_CORPORATION_DESCRIPTION",             "{1_CityName}野牛肉牛排馆，以其豪放的风格吸引了我国无数的肉食爱好者。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_DLV_BISON_LEATHER_INDUSTRY_DESCRIPTION",                 "野牛皮厚重坚韧，{1_CityName}的手艺人将其制成可以传承几代人的皮制帐篷。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_DLV_BISON_LEATHER_CORPORATION_DESCRIPTION",              "{1_CityName}野牛皮革制成的皮靴、皮带，是我国粗犷硬汉的标志。"),
 
@@ -1346,8 +1346,8 @@ insert or replace into LocalizedText (Language, Tag, Text) values
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_LEU_P0K_POTATOES_CORPORATION_TEXT",                "食品集团在{1_CityName}推广马铃薯机械化种植，并将丰收的土豆加工为各种便捷食品。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_LEU_P0K_POTATOES_BREWING_INDUSTRY_DESCRIPTION",          "{1_CityName}人懂得用发芽的马铃薯酿制烈酒，以此驱散高原的严寒。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_LEU_P0K_POTATOES_BREWING_CORPORATION_DESCRIPTION",       "{1_CityName}伏特加酒厂出产的“火块茎”烈酒，以其纯净热烈闻名于我国。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_LEU_P0K_POTATOES_CROPS_INDUSTRY_DESCRIPTION",            "{1_CityName}的农家地窖里堆满了马铃薯，这是他们过冬的底气。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_LEU_P0K_POTATOES_CROPS_CORPORATION_DESCRIPTION",         "速冻薯条和土豆泥粉从{1_CityName}的工厂产出，改变了我国快节奏的饮食习惯。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_LEU_P0K_POTATOES_STAPLE_INDUSTRY_DESCRIPTION",           "{1_CityName}的农家地窖里堆满了马铃薯，这是他们过冬的底气。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_LEU_P0K_POTATOES_STAPLE_CORPORATION_DESCRIPTION",        "速冻薯条和土豆泥粉从{1_CityName}的工厂产出，改变了我国快节奏的饮食习惯。"),
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_LEU_P0K_CAPYBARAS_INDUSTRY_TEXT",                  "{1_CityName}的沼泽和河流边，生活着世界上最大的啮齿动物——性情温和的水豚。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_LEU_P0K_CAPYBARAS_CORPORATION_TEXT",               "水豚养殖场在{1_CityName}建立，利用其皮毛和温顺的性情开发价值。"),
@@ -1372,8 +1372,8 @@ insert or replace into LocalizedText (Language, Tag, Text) values
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_LEU_P0K_QUINOA_INDUSTRY_TEXT",                     "藜麦在{1_CityName}高原的风中摇曳，传说这是神的食粮。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_LEU_P0K_QUINOA_CORPORATION_TEXT",                  "高档食品超市在{1_CityName}签订订单农业，将藜麦包装成健康谷物推向世界。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_LEU_P0K_QUINOA_CROPS_INDUSTRY_DESCRIPTION",              "{1_CityName}的农民用藜麦煮粥、做饼，这种全营养谷物支撑着高原生命。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_LEU_P0K_QUINOA_CROPS_CORPORATION_DESCRIPTION",           "{1_CityName}藜麦沙拉和谷物碗，被我国健身和素食人群视为能量基石。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_LEU_P0K_QUINOA_STAPLE_INDUSTRY_DESCRIPTION",             "{1_CityName}的农民用藜麦煮粥、做饼，这种全营养谷物支撑着高原生命。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_LEU_P0K_QUINOA_STAPLE_CORPORATION_DESCRIPTION",          "{1_CityName}藜麦沙拉和谷物碗，被我国健身和素食人群视为能量基石。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_LEU_P0K_QUINOA_SEASONING_INDUSTRY_DESCRIPTION",          "{1_CityName}的厨师把藜麦磨成粉，混入香料制成特制的调味酱，沾肉极佳。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_LEU_P0K_QUINOA_SEASONING_CORPORATION_DESCRIPTION",       "{1_CityName}藜麦酱油和膨化藜麦粒，以其独特口感丰富了我国的零食调味市场。"),
 
@@ -1386,10 +1386,10 @@ insert or replace into LocalizedText (Language, Tag, Text) values
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_SUK_SQUID_INDUSTRY_TEXT",                          "{1_CityName}的渔民用灯光诱捕夜间上浮的鱿鱼，海面上恍若繁星点点。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_SUK_SQUID_CORPORATION_TEXT",                       "水产企业为{1_CityName}的船队配备了远洋拖网，鱿鱼捕捞量大幅提升。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_SQUID_CUISINE_INDUSTRY_DESCRIPTION",                 "{1_CityName}的厨师能把鱿鱼切成精致的麦穗花刀，爆炒后脆嫩无比。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_SQUID_CUISINE_CORPORATION_DESCRIPTION",              "{1_CityName}海鲜主题餐厅以秘制鱿鱼圈作为招牌，食客需提前一周预约。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_SQUID_SEAFOOD_INDUSTRY_DESCRIPTION",                 "{1_CityName}码头边的摊位，总是能见到串起来晾晒的鱿鱼干，咸鲜可口。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_SQUID_SEAFOOD_CORPORATION_DESCRIPTION",              "{1_CityName}的冷冻鱿鱼出口至我国各地，成为街头铁板烧的人气食材。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_SQUID_DELICACY_INDUSTRY_DESCRIPTION",                "{1_CityName}的厨师能把鱿鱼切成精致的麦穗花刀，爆炒后脆嫩无比。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_SQUID_DELICACY_CORPORATION_DESCRIPTION",             "{1_CityName}海鲜主题餐厅以秘制鱿鱼圈作为招牌，食客需提前一周预约。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_SQUID_AQUACULTURE_INDUSTRY_DESCRIPTION",             "{1_CityName}码头边的摊位，总是能见到串起来晾晒的鱿鱼干，咸鲜可口。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_SQUID_AQUACULTURE_CORPORATION_DESCRIPTION",          "{1_CityName}的冷冻鱿鱼出口至我国各地，成为街头铁板烧的人气食材。"),
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_SUK_SEALS_INDUSTRY_TEXT",                          "{1_CityName}的冰冷海滨是海豹的乐园，当地原住民依赖它们获得食物与毛皮。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_SUK_SEALS_CORPORATION_TEXT",                       "海洋生物研究所在{1_CityName}保护海豹种群，并且为生物资源的合理开发制定计划。"),
@@ -1407,17 +1407,17 @@ insert or replace into LocalizedText (Language, Tag, Text) values
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_SUK_LOBSTER_INDUSTRY_TEXT",                        "{1_CityName}海岸的礁石下躲藏着威风凛凛的大龙虾，虾钳硕大有力。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_SUK_LOBSTER_CORPORATION_TEXT",                     "捕捞龙虾的帆船在{1_CityName}的港口络绎不绝，为数万名渔民提供岗位。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_LOBSTER_CUISINE_INDUSTRY_DESCRIPTION",               "{1_CityName}的名厨用黄油煎烤龙虾，淋上特制酱汁，是一道著名的压轴菜。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_LOBSTER_CUISINE_CORPORATION_DESCRIPTION",            "{1_CityName}“红龙”龙虾主题汉堡，因其奢华的用料在我国网红店排起长队。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_LOBSTER_SEAFOOD_INDUSTRY_DESCRIPTION",               "{1_CityName}清晨刚出水的龙虾，直接扔进锅里清蒸，肉质紧实弹牙。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_LOBSTER_SEAFOOD_CORPORATION_DESCRIPTION",            "{1_CityName}冷冻龙虾尾为我国的内陆超市带来了平价的海鲜盛宴。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_LOBSTER_DELICACY_INDUSTRY_DESCRIPTION",              "{1_CityName}的名厨用黄油煎烤龙虾，淋上特制酱汁，是一道著名的压轴菜。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_LOBSTER_DELICACY_CORPORATION_DESCRIPTION",           "{1_CityName}“红龙”龙虾主题汉堡，因其奢华的用料在我国网红店排起长队。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_LOBSTER_AQUACULTURE_INDUSTRY_DESCRIPTION",           "{1_CityName}清晨刚出水的龙虾，直接扔进锅里清蒸，肉质紧实弹牙。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_LOBSTER_AQUACULTURE_CORPORATION_DESCRIPTION",        "{1_CityName}冷冻龙虾尾为我国的内陆超市带来了平价的海鲜盛宴。"),
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_SUK_RAYS_INDUSTRY_TEXT",                           "赤魟如隐形的毯子掠过{1_CityName}近海平坦的沙质海底，只留一双突出的眼睛。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_SUK_RAYS_CORPORATION_TEXT",                        "干制的{1_CityName}赤魟鳍和皮早已是我国名贵菜肴不可分割的一部分。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_RAYS_CUISINE_INDUSTRY_DESCRIPTION",                  "{1_CityName}街头铁板上，赤魟肉在酱汁里煎得滋滋作响，配啤酒一绝。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_RAYS_CUISINE_CORPORATION_DESCRIPTION",               "{1_CityName}赤魟肉饼因为独特的风味，成为我国飞行旅客的猎奇小吃。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_RAYS_SEAFOOD_INDUSTRY_DESCRIPTION",                  "{1_CityName}渔民将赤魟的裙边干制，泡发后极富胶质，口感滑嫩。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_RAYS_SEAFOOD_CORPORATION_DESCRIPTION",               "{1_CityName}赤魟翅干是我国佛跳墙等名菜里的重要食材，软糯鲜香。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_RAYS_DELICACY_INDUSTRY_DESCRIPTION",                 "{1_CityName}街头铁板上，赤魟肉在酱汁里煎得滋滋作响，配啤酒一绝。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_RAYS_DELICACY_CORPORATION_DESCRIPTION",              "{1_CityName}赤魟肉饼因为独特的风味，成为我国飞行旅客的猎奇小吃。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_RAYS_AQUACULTURE_INDUSTRY_DESCRIPTION",              "{1_CityName}渔民将赤魟的裙边干制，泡发后极富胶质，口感滑嫩。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_RAYS_AQUACULTURE_CORPORATION_DESCRIPTION",           "{1_CityName}赤魟翅干是我国佛跳墙等名菜里的重要食材，软糯鲜香。"),
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_SUK_ABALONE_INDUSTRY_TEXT",                        "激流长年冲刷{1_CityName}的礁石，这里紧紧吸附着珍贵的单壳贝——鲍鱼。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_SUK_ABALONE_CORPORATION_TEXT",                     "我国水产科学家锐意进取，终于在{1_CityName}海域实现了鲍鱼人工养殖。"),
@@ -1428,8 +1428,8 @@ insert or replace into LocalizedText (Language, Tag, Text) values
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_SUK_CAVIAR_INDUSTRY_TEXT",                         "{1_CityName}的河道是鲟鱼洄游产卵之地，黑亮的鱼籽是自然的珍宝。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_SUK_CAVIAR_CORPORATION_TEXT",                      "{1_CityName}养殖基地用点击刺激鲟鱼排卵，让鱼子酱稳定生产。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_CAVIAR_SEAFOOD_INDUSTRY_DESCRIPTION",                "{1_CityName}的鱼子酱颗粒饱满，入口后在舌尖轻轻爆破，释放出海洋的鲜味。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_CAVIAR_SEAFOOD_CORPORATION_DESCRIPTION",             "{1_CityName}鲟鱼子酱听装出口，被誉为我国餐桌上的“黑黄金”。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_CAVIAR_AQUACULTURE_INDUSTRY_DESCRIPTION",            "{1_CityName}的鱼子酱颗粒饱满，入口后在舌尖轻轻爆破，释放出海洋的鲜味。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_CAVIAR_AQUACULTURE_CORPORATION_DESCRIPTION",         "{1_CityName}鲟鱼子酱听装出口，被誉为我国餐桌上的“黑黄金”。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_CAVIAR_SEASONING_INDUSTRY_DESCRIPTION",              "{1_CityName}的厨师大胆地将鱼子酱用作调味，即使是配烤土豆也能化平凡为神奇。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_SUK_CAVIAR_SEASONING_CORPORATION_DESCRIPTION",           "{1_CityName}鱼子酱调味酱和粉料，让我国的普通家庭也能尝到奢华的味道。"),
 
@@ -1447,11 +1447,11 @@ insert or replace into LocalizedText (Language, Tag, Text) values
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_LAPIS_DECORATION_INDUSTRY_DESCRIPTION",                  "{1_CityName}贵族用青金石制作印章和项链，相信它能抵御邪祟。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_LAPIS_DECORATION_CORPORATION_DESCRIPTION",               "{1_CityName}青金石耳环以深邃蓝色点缀了我国的优雅晚宴。"),
 
-  ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_LEAD_INDUSTRY_TEXT",                               "{1_CityName}山脉中发现了闪耀着金属光泽的铅锌矿脉，引来探矿者扎根。"),
+  ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_LEAD_INDUSTRY_TEXT",                               "{1_CityName}山脉中发现了闪耀着金属光泽的方铅矿脉，引来探矿者扎根。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_LEAD_CORPORATION_TEXT",                            "选矿与冶炼基地在{1_CityName}成立，将铅、锌分离，供应工业原料。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_LEAD_MEDICINE_INDUSTRY_DESCRIPTION",                     "{1_CityName}的药师利用铅丹和炉甘石，调制成消炎收敛的古老药膏。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_LEAD_MEDICINE_CORPORATION_DESCRIPTION",                  "制药公司以{1_CityName}产出的高纯度氧化锌为原料，生产出我国家家户户营养口服液。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_LEAD_METALLURGY_INDUSTRY_DESCRIPTION",                   "{1_CityName}的熔炉将铅锌矿石化作银白的锌块与沉重的铅锭。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_LEAD_METALLURGY_INDUSTRY_DESCRIPTION",                   "{1_CityName}的熔炉将方铅矿石化作银白的锌块与沉重的铅锭。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_LEAD_METALLURGY_CORPORATION_DESCRIPTION",                "{1_CityName}锌业公司生产的镀锌钢板，有效抵御了我国的钢铁锈蚀之灾。"),
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_PLATINUM_INDUSTRY_TEXT",                           "{1_CityName}冲积层中混杂着一种沉重的银白色金属，曾被人视为未成熟的黄金丢弃。"),
@@ -1505,8 +1505,8 @@ insert or replace into LocalizedText (Language, Tag, Text) values
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_ALOE_INDUSTRY_TEXT",                               "{1_CityName}干旱的土地上，肉质肥厚的芦荟顽强生长，仿佛沙漠绿泉。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_ALOE_CORPORATION_TEXT",                            "生物科技公司在{1_CityName}建立芦荟种植与凝胶提取基地。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_ALOE_CUISINE_INDUSTRY_DESCRIPTION",                      "{1_CityName}人将芦荟晶莹的叶肉切丁，与蜂蜜同煮，成为清热的消暑甜品。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_ALOE_CUISINE_CORPORATION_DESCRIPTION",                   "{1_CityName}芦荟果粒酸奶是我国年轻人最爱的健康零食之一。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_ALOE_DELICACY_INDUSTRY_DESCRIPTION",                     "{1_CityName}人将芦荟晶莹的叶肉切丁，与蜂蜜同煮，成为清热的消暑甜品。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_ALOE_DELICACY_CORPORATION_DESCRIPTION",                  "{1_CityName}芦荟果粒酸奶是我国年轻人最爱的健康零食之一。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_ALOE_MEDICINE_INDUSTRY_DESCRIPTION",                     "被烫伤或晒伤时，{1_CityName}人家家户户都会掰一块芦荟涂抹皮肤，瞬间清凉。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_ALOE_MEDICINE_CORPORATION_DESCRIPTION",                  "{1_CityName}芦荟胶面膜和烫伤膏，是我国千家万户药箱里的必备品。"),
 
@@ -1526,17 +1526,17 @@ insert or replace into LocalizedText (Language, Tag, Text) values
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_CAVIAR_INDUSTRY_TEXT",                             "{1_CityName}冷冽的山泉溪流中，虹鳟鱼如水中彩虹，机敏地躲避着垂钓者。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_CAVIAR_CORPORATION_TEXT",                          "冷水鱼养殖场利用{1_CityName}的优质水源，推广虹鳟网箱与流水养殖。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_CAVIAR_CUISINE_INDUSTRY_DESCRIPTION",                    "{1_CityName}的熏鱼师傅用果木将虹鳟熏制成金红色，油润咸香。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_CAVIAR_CUISINE_CORPORATION_DESCRIPTION",                 "{1_CityName}即食虹鳟条，作为我国户外运动者补充蛋白的美味零食，大受欢迎。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_CAVIAR_SEAFOOD_INDUSTRY_DESCRIPTION",                    "刚钓上来的{1_CityName}虹鳟，直接上火烤制，撒上粗盐就是人间美味。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_CAVIAR_SEAFOOD_CORPORATION_DESCRIPTION",                 "{1_CityName}虹鳟生鱼片在我国内陆日料店作为三文鱼亲民替代品，日渐流行。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_CAVIAR_DELICACY_INDUSTRY_DESCRIPTION",                   "{1_CityName}的熏鱼师傅用果木将虹鳟熏制成金红色，油润咸香。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_CAVIAR_DELICACY_CORPORATION_DESCRIPTION",                "{1_CityName}即食虹鳟条，作为我国户外运动者补充蛋白的美味零食，大受欢迎。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_CAVIAR_AQUACULTURE_INDUSTRY_DESCRIPTION",                "刚钓上来的{1_CityName}虹鳟，直接上火烤制，撒上粗盐就是人间美味。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_CAVIAR_AQUACULTURE_CORPORATION_DESCRIPTION",             "{1_CityName}虹鳟生鱼片在我国内陆日料店作为三文鱼亲民替代品，日渐流行。"),
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_SALMON_INDUSTRY_TEXT",                             "{1_CityName}湍急清冷的溪流中，成群的三文鱼逆流而上，完成生命轮回。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_SALMON_CORPORATION_TEXT",                          "三文鱼养殖网箱在{1_CityName}的峡湾铺开，无微不至地管理着这种美味的鱼类。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SALMON_CUISINE_INDUSTRY_DESCRIPTION",                    "{1_CityName}的烟熏三文鱼作坊用松枝慢火熏制，赋予鱼肉橡木般的风味。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SALMON_CUISINE_CORPORATION_DESCRIPTION",                 "{1_CityName}烟熏三文鱼三明治，风靡我国的健康轻食圈和早午餐餐桌。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SALMON_SEAFOOD_INDUSTRY_DESCRIPTION",                    "{1_CityName}切出的三文鱼刺身有着完美的大理石油脂纹路，入口即化。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SALMON_SEAFOOD_CORPORATION_DESCRIPTION",                 "{1_CityName}冰鲜三文鱼每日空运，是我国日料店评级最高的鱼生。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SALMON_DELICACY_INDUSTRY_DESCRIPTION",                   "{1_CityName}的烟熏三文鱼作坊用松枝慢火熏制，赋予鱼肉橡木般的风味。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SALMON_DELICACY_CORPORATION_DESCRIPTION",                "{1_CityName}烟熏三文鱼三明治，风靡我国的健康轻食圈和早午餐餐桌。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SALMON_AQUACULTURE_INDUSTRY_DESCRIPTION",                "{1_CityName}切出的三文鱼刺身有着完美的大理石油脂纹路，入口即化。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SALMON_AQUACULTURE_CORPORATION_DESCRIPTION",             "{1_CityName}冰鲜三文鱼每日空运，是我国日料店评级最高的鱼生。"),
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_ALGAE_INDUSTRY_TEXT",                              "{1_CityName}的冷水海域生长着茂密的巨型海带森林，随波摇曳如同海底龙宫。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_ALGAE_CORPORATION_TEXT",                           "{1_CityName}的浅海有片区域遍布绳索，是我国的海带养殖中心。"),
@@ -1617,8 +1617,8 @@ insert or replace into LocalizedText (Language, Tag, Text) values
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_HAM_INDUSTRY_TEXT",                                "{1_CityName}的山风吹拂着挂在屋檐下的猪腿，在时光中慢慢发酵成红宝石般的生火腿。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_HAM_CORPORATION_TEXT",                             "肉类食品集团在{1_CityName}建立起控温控湿的生鲜窖藏库，规模化生产这一极品。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_HAM_CUISINE_INDUSTRY_DESCRIPTION",                       "薄如蝉翼的{1_CityName}火腿切片入口即化，带着橡果和时间的绵长回味。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_HAM_CUISINE_CORPORATION_DESCRIPTION",                    "{1_CityName}伊比利亚式火腿，是我国高级酒会和礼品清单上的常胜将军。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_HAM_DELICACY_INDUSTRY_DESCRIPTION",                      "薄如蝉翼的{1_CityName}火腿切片入口即化，带着橡果和时间的绵长回味。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_HAM_DELICACY_CORPORATION_DESCRIPTION",                   "{1_CityName}伊比利亚式火腿，是我国高级酒会和礼品清单上的常胜将军。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_HAM_OIL_INDUSTRY_DESCRIPTION",                           "{1_CityName}人善于利用肥猪肉，炼出香气扑鼻的猪油，用来煎炒蔬菜。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_HAM_OIL_CORPORATION_DESCRIPTION",                        "{1_CityName}猪油辣酱，将动物油脂的醇厚发挥到极致，是我国拌面神器。"),
 
@@ -1647,20 +1647,20 @@ insert or replace into LocalizedText (Language, Tag, Text) values
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_COD_CORPORATION_TEXT",                             "大型拖网加工船在{1_CityName}作业，将鳕鱼直接在船上处理为冻鱼片。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_COD_MEDICINE_INDUSTRY_DESCRIPTION",                      "{1_CityName}的渔民从鳕鱼肝脏中仔细刮取淡黄色的油脂，治疗夜盲症。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_COD_MEDICINE_CORPORATION_DESCRIPTION",                   "{1_CityName}鳕鱼肝油胶囊是我国一代人成长的记忆，守护骨骼和视力。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_COD_SEAFOOD_INDUSTRY_DESCRIPTION",                       "{1_CityName}的晒鱼架上晾满了开膛的鳕鱼，在冷风中变成耐储存的鳕鱼干。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_COD_SEAFOOD_CORPORATION_DESCRIPTION",                    "{1_CityName}北极鳕鱼汉堡排，是我国家庭冰箱里的重要储备粮。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_COD_AQUACULTURE_INDUSTRY_DESCRIPTION",                   "{1_CityName}的晒鱼架上晾满了开膛的鳕鱼，在冷风中变成耐储存的鳕鱼干。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_COD_AQUACULTURE_CORPORATION_DESCRIPTION",                "{1_CityName}北极鳕鱼汉堡排，是我国家庭冰箱里的重要储备粮。"),
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_MACKEREL_INDUSTRY_TEXT",                           "{1_CityName}的近海常能围捕到银背条纹的鲭鱼群，夜晚渔火点点。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_MACKEREL_CORPORATION_TEXT",                        "鱼罐头厂与鱼粉加工厂依据{1_CityName}鲭鱼的肥美特性，设计出专门生产线。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_MACKEREL_MEDICINE_INDUSTRY_DESCRIPTION",                 "{1_CityName}老渔民经常吃肥的鲭鱼，他们认为这能预防冬季的心脏病。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_MACKEREL_MEDICINE_CORPORATION_DESCRIPTION",              "{1_CityName}鲭鱼油提纯的EPA胶囊，是我国调节血脂的明星保健品。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_MACKEREL_SEAFOOD_INDUSTRY_DESCRIPTION",                  "{1_CityName}把鲭鱼用醋和盐腌制，做成可以久放的醋鲭鱼，风味独特。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_MACKEREL_SEAFOOD_CORPORATION_DESCRIPTION",               "{1_CityName}茄汁鲭鱼罐头，是我国应急储备和户外野营的经典口味。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_MACKEREL_AQUACULTURE_INDUSTRY_DESCRIPTION",              "{1_CityName}把鲭鱼用醋和盐腌制，做成可以久放的醋鲭鱼，风味独特。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_MACKEREL_AQUACULTURE_CORPORATION_DESCRIPTION",           "{1_CityName}茄汁鲭鱼罐头，是我国应急储备和户外野营的经典口味。"),
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_MUSSELS_INDUSTRY_TEXT",                            "{1_CityName}海浪拍打的礁石上，密密麻麻附着着黝黑发亮的青口贝。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_MUSSELS_CORPORATION_TEXT",                         "贝类养殖公司采用浮筏吊养技术，将{1_CityName}的青口贝产量翻了几番。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_MUSSELS_CUISINE_INDUSTRY_DESCRIPTION",                   "{1_CityName}烹饪青口贝的方法极其简单，白葡萄酒一浇，焖熟的贝肉鲜甜无比。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_MUSSELS_CUISINE_CORPORATION_DESCRIPTION",                "{1_CityName}“海洋香吻”青口贝主题餐厅，让食客体验最正宗的海风味道。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_MUSSELS_DELICACY_INDUSTRY_DESCRIPTION",                  "{1_CityName}烹饪青口贝的方法极其简单，白葡萄酒一浇，焖熟的贝肉鲜甜无比。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_MUSSELS_DELICACY_CORPORATION_DESCRIPTION",               "{1_CityName}“海洋香吻”青口贝主题餐厅，让食客体验最正宗的海风味道。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_MUSSELS_MARINE_PRODUCTS_INDUSTRY_DESCRIPTION",           "趁潮水退去，{1_CityName}的赶海人麻利地将青口贝从礁石上铲入背篓。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_MUSSELS_MARINE_PRODUCTS_CORPORATION_DESCRIPTION",        "{1_CityName}产的速冻青口贝肉，是我国海鲜披萨和西班牙烩饭的必备配料。"),
 
@@ -1673,10 +1673,10 @@ insert or replace into LocalizedText (Language, Tag, Text) values
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_SEA_URCHIN_INDUSTRY_TEXT",                         "{1_CityName}的礁石潮间带布满了黑色的长刺海胆，小心翼翼撬开，里面藏着金黄色的宝。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_SEA_URCHIN_CORPORATION_TEXT",                      "海胆加工厂在{1_CityName}将新鲜海胆开壳取黄，急速冷冻锁鲜。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SEA_URCHIN_CUISINE_INDUSTRY_DESCRIPTION",                "{1_CityName}的厨师将海胆与鸡蛋、奶油混合，蒸出海胆茶碗蒸，滑嫩无比。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SEA_URCHIN_CUISINE_CORPORATION_DESCRIPTION",             "{1_CityName}海胆酱以其浓郁的奶油鲜味，成为我国分子料理界的新宠。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SEA_URCHIN_SEAFOOD_INDUSTRY_DESCRIPTION",                "{1_CityName}海胆黄带着淡淡的大海甜味，用勺子挖着吃，是对味蕾的极致犒赏。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SEA_URCHIN_SEAFOOD_CORPORATION_DESCRIPTION",             "{1_CityName}海胆黄罐头与冷冻板，是我国高档寿司店与私厨的必备库存。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SEA_URCHIN_DELICACY_INDUSTRY_DESCRIPTION",               "{1_CityName}的厨师将海胆与鸡蛋、奶油混合，蒸出海胆茶碗蒸，滑嫩无比。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SEA_URCHIN_DELICACY_CORPORATION_DESCRIPTION",            "{1_CityName}海胆酱以其浓郁的奶油鲜味，成为我国分子料理界的新宠。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SEA_URCHIN_AQUACULTURE_INDUSTRY_DESCRIPTION",            "{1_CityName}海胆黄带着淡淡的大海甜味，用勺子挖着吃，是对味蕾的极致犒赏。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SEA_URCHIN_AQUACULTURE_CORPORATION_DESCRIPTION",         "{1_CityName}海胆黄罐头与冷冻板，是我国高档寿司店与私厨的必备库存。"),
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_ORCA_INDUSTRY_TEXT",                               "{1_CityName}外的冰冷海域，黑白相间的虎鲸群高高跃起，是海洋顶级的捕食者。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_ORCA_CORPORATION_TEXT",                            "极地游艇公司以{1_CityName}为母港，组织观鲸生态游，严格保持距离。"),
@@ -1708,8 +1708,8 @@ insert or replace into LocalizedText (Language, Tag, Text) values
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_MUSHROOMS_INDUSTRY_TEXT",                          "{1_CityName}水草丰美的草原上，雨后一圈圈洁白的口蘑破土而出，牧民争相采摘。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_MUSHROOMS_CORPORATION_TEXT",                       "食用菌企业从{1_CityName}草原的牧民手中收购口蘑，制成罐头与干片。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_MUSHROOMS_CUISINE_INDUSTRY_DESCRIPTION",                 "{1_CityName}人在锅中用白水涮口蘑，一口鲜汤胜过鸡汤。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_MUSHROOMS_CUISINE_CORPORATION_DESCRIPTION",              "{1_CityName}草原白蘑酱，因其极致的鲜美，成为我国聘任的佳品。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_MUSHROOMS_DELICACY_INDUSTRY_DESCRIPTION",                "{1_CityName}人在锅中用白水涮口蘑，一口鲜汤胜过鸡汤。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_MUSHROOMS_DELICACY_CORPORATION_DESCRIPTION",             "{1_CityName}草原白蘑酱，因其极致的鲜美，成为我国聘任的佳品。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_MUSHROOMS_MEDICINE_INDUSTRY_DESCRIPTION",                "{1_CityName}的蒙医认为口蘑有舒筋活血、降低血脂的功效，常作药膳。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_MUSHROOMS_MEDICINE_CORPORATION_DESCRIPTION",             "{1_CityName}口蘑多糖胶囊在我国的保健品市场上供不应求。"),
 
@@ -1734,12 +1734,12 @@ insert or replace into LocalizedText (Language, Tag, Text) values
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_DATES_FRUIT_INDUSTRY_DESCRIPTION",                       "{1_CityName}的孩童最期待椰枣成熟的季节，饱满的果实是天然的糖果。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_DATES_FRUIT_CORPORATION_DESCRIPTION",                    "{1_CityName}日晒椰枣干，因其营养丰富且便于携带，成为我国探险家的常备能量棒。"),
 
-  ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_SAFFRON_INDUSTRY_TEXT",                            "金秋的{1_CityName}，紫色的藏红花在风中绽放，一缕缕红色花柱是上等的药材。"),
-  ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_SAFFRON_CORPORATION_TEXT",                         "香料集团精心组织{1_CityName}藏红花的采摘与烘干，每一克都价值不菲。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SAFFRON_MEDICINE_INDUSTRY_DESCRIPTION",                  "{1_CityName}的老医师用藏红花泡水给病人服用，活血解郁，暖身散寒。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SAFFRON_MEDICINE_CORPORATION_DESCRIPTION",               "{1_CityName}藏红花素在我国被开发为抗抑郁和护眼的珍贵保健品。"),
+  ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_SAFFRON_INDUSTRY_TEXT",                            "金秋的{1_CityName}，紫色的番红花在风中绽放，一缕缕红色花柱是上等的药材。"),
+  ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_SAFFRON_CORPORATION_TEXT",                         "香料集团精心组织{1_CityName}番红花的采摘与烘干，每一克都价值不菲。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SAFFRON_MEDICINE_INDUSTRY_DESCRIPTION",                  "{1_CityName}的老医师用番红花泡水给病人服用，活血解郁，暖身散寒。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SAFFRON_MEDICINE_CORPORATION_DESCRIPTION",               "{1_CityName}番红花素在我国被开发为抗抑郁和护眼的珍贵保健品。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_SAFFRON_ORNAMENTAL_INDUSTRY_DESCRIPTION",                "{1_CityName}人将番红花球茎种在石槽里，花开时满院生辉，幽香阵阵。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SAFFRON_ORNAMENTAL_CORPORATION_DESCRIPTION",             "{1_CityName}藏红花种球出口，让我国的园艺爱好者也能种出“红色黄金”。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SAFFRON_ORNAMENTAL_CORPORATION_DESCRIPTION",             "{1_CityName}番红花种球出口，让我国的园艺爱好者也能种出“红色黄金”。"),
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_TOMATO_INDUSTRY_TEXT",                             "{1_CityName}的菜园里，红彤彤的番茄挂满枝头，最初只被当作观赏植物。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_TOMATO_CORPORATION_TEXT",                          "食品加工厂在{1_CityName}拔地而起，将新鲜的番茄转化为易于储存的酱料和饮料。"),
@@ -1752,22 +1752,22 @@ insert or replace into LocalizedText (Language, Tag, Text) values
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_BARLEY_CORPORATION_TEXT",                          "{1_CityName}地方政府大力推动青稞加工产业，力图解决高原农民的生计困境。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_BARLEY_BREWING_INDUSTRY_DESCRIPTION",                    "{1_CityName}的酿酒作坊用青稞和雪山融水，蒸酿出猛烈而清澈的烧酒。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_BARLEY_BREWING_CORPORATION_DESCRIPTION",                 "{1_CityName}青稞酒厂出品的“雪山魂”白酒，是我国高度烈酒市场上的新贵。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_BARLEY_CROPS_INDUSTRY_DESCRIPTION",                      "{1_CityName}的农民把青稞炒熟磨成糌粑，这是他们朝圣和劳作时的能量来源。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_BARLEY_CROPS_CORPORATION_DESCRIPTION",                   "{1_CityName}青稞麦片和饼干被送上我国人的早餐桌，带来高原谷物的清香。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_BARLEY_STAPLE_INDUSTRY_DESCRIPTION",                      "{1_CityName}的农民把青稞炒熟磨成糌粑，这是他们朝圣和劳作时的能量来源。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_BARLEY_STAPLE_CORPORATION_DESCRIPTION",                   "{1_CityName}青稞麦片和饼干被送上我国人的早餐桌，带来高原谷物的清香。"),
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_POTATO_INDUSTRY_TEXT",                             "番薯藤蔓疯长，在{1_CityName}的农田地下结出饱满的块根，救荒无数。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_POTATO_CORPORATION_TEXT",                          "{1_CityName}的地方政府大力番薯的加工潜力，生产淀粉、粉条和休闲食品，以提高农民收入。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_POTATO_CROPS_INDUSTRY_DESCRIPTION",                      "{1_CityName}的孩子最期待街角的烤番薯摊，剥开焦皮，滚烫香甜。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_POTATO_CROPS_CORPORATION_DESCRIPTION",                   "{1_CityName}烤番薯冷冻半成品，让我国的城市人在微波炉里就能重温童年。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_POTATO_CUISINE_INDUSTRY_DESCRIPTION",                    "{1_CityName}人把番薯磨浆，漏成爽滑的粉条，搭配酸辣汤，是人间至味。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_POTATO_CUISINE_CORPORATION_DESCRIPTION",                 "{1_CityName}番薯干和紫薯仔等零食，凭借天然甜糯，在我国白领间刮起旋风。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_POTATO_STAPLE_INDUSTRY_DESCRIPTION",                     "{1_CityName}的孩子最期待街角的烤番薯摊，剥开焦皮，滚烫香甜。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_POTATO_STAPLE_CORPORATION_DESCRIPTION",                  "{1_CityName}烤番薯冷冻半成品，让我国的城市人在微波炉里就能重温童年。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_POTATO_DELICACY_INDUSTRY_DESCRIPTION",                   "{1_CityName}人把番薯磨浆，漏成爽滑的粉条，搭配酸辣汤，是人间至味。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_POTATO_DELICACY_CORPORATION_DESCRIPTION",                "{1_CityName}番薯干和紫薯仔等零食，凭借天然甜糯，在我国白领间刮起旋风。"),
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_SORGHUM_INDUSTRY_TEXT",                            "红彤彤的高粱穗子在{1_CityName}的旱地中顽强生长，如同燃烧的火把。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_SORGHUM_CORPORATION_TEXT",                         "酿酒集团在{1_CityName}建立高粱种植基地，专供名酒生产的原料。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_SORGHUM_BREWING_INDUSTRY_DESCRIPTION",                   "{1_CityName}的酒作坊用大曲发酵高粱，蒸出香气凛冽的中国白酒。"),
   ("zh_Hans_CN",  "LOC_HD_RESOURCE_SORGHUM_BREWING_CORPORATION_DESCRIPTION",                "{1_CityName}高粱白酒以其窖香浓郁、回味悠长的特点，在我国烈酒比赛中夺魁。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SORGHUM_CROPS_INDUSTRY_DESCRIPTION",                     "{1_CityName}人把高粱磨碎蒸成红面鱼鱼，蘸着酸辣的汁水，是地道农家味。"),
-  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SORGHUM_CROPS_CORPORATION_DESCRIPTION",                  "{1_CityName}高粱米与饲料加工业，为我国的畜牧业和餐桌提供着坚实后盾。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SORGHUM_STAPLE_INDUSTRY_DESCRIPTION",                    "{1_CityName}人把高粱磨碎蒸成红面鱼鱼，蘸着酸辣的汁水，是地道农家味。"),
+  ("zh_Hans_CN",  "LOC_HD_RESOURCE_SORGHUM_STAPLE_CORPORATION_DESCRIPTION",                 "{1_CityName}高粱米与饲料加工业，为我国的畜牧业和餐桌提供着坚实后盾。"),
 
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_STRAWBERRY_INDUSTRY_TEXT",                         "{1_CityName}的草莓园里，翠绿的叶子下藏着鲜红娇嫩的心形浆果。"),
   ("zh_Hans_CN",  "LOC_HD_BUILD_RESOURCE_STRAWBERRY_CORPORATION_TEXT",                      "农业合作社在{1_CityName}的乡村普及高架基质栽培，无公害草莓的产量逐年攀升。"),

@@ -394,10 +394,10 @@ values
     ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_TOXINS_4_NAME",       "黄金箭毒蛙仿真钥匙扣"),
     ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_TOXINS_5_NAME",       "京东特卖箭毒蛙型背包"),
 
-    ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_SAFFRON_1_NAME",      "伊朗长丝藏红花茶"),
-    ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_SAFFRON_2_NAME",      "藏红花香皂"),
+    ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_SAFFRON_1_NAME",      "伊朗长丝番红花茶"),
+    ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_SAFFRON_2_NAME",      "番红花香皂"),
     ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_SAFFRON_3_NAME",      "玉林花草茶"),
-    ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_SAFFRON_4_NAME",      "藏红花泥面膜"),
+    ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_SAFFRON_4_NAME",      "番红花泥面膜"),
     ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_SAFFRON_5_NAME",      "番红花景观盆栽"),
 
     ("zh_Hans_CN",  "LOC_GREATWORK_PRODUCT_STRAWBERRY_1_NAME",   "鲜草莓水果捞"),
